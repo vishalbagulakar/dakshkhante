@@ -252,9 +252,88 @@ html:not(.js) .cut{position:relative;left:auto;bottom:auto;transform:none;displa
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none !important;transition:none !important}
 }
+
+/* ================= birthday entry gate (1 Dec 2026) ================= */
+.gate{display:none}
+.gated .gate{display:block;position:fixed;top:0;left:0;width:100%;height:100%;z-index:200;background:radial-gradient(ellipse at 50% 38%,#17120d 0%,#080706 62%,#040404 100%);overflow:hidden;color:var(--ink);transition:opacity 1.4s ease}
+.gated body{overflow:hidden}
+.gated .tease,.gated .tease *,.gated .camp,.gated .tease .rule::before,.gated .tease .rule::after{animation:none!important}
+.gate.out{opacity:0;pointer-events:none}
+#gfx{position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:none}
+.g-card{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 var(--gut);transition:opacity .9s ease,transform 1.2s cubic-bezier(.2,.7,.1,1)}
+.g-date{margin:0 0 1.4rem;font-size:.66rem;letter-spacing:.5em;padding-left:.5em;text-transform:uppercase;color:var(--saffron);opacity:.85}
+.g-card h2{margin:0;font-family:var(--body);font-weight:400;text-transform:uppercase;font-size:clamp(1rem,4.6vw,1.9rem);letter-spacing:.42em;padding-left:.42em;line-height:1.7;
+  background:linear-gradient(100deg,#6d7178 0%,#a9adb3 40%,#e9e4da 50%,#a9adb3 60%,#6d7178 100%);background-size:280% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:glint 7s ease-in-out infinite}
+.g-card h2 b{display:block;font-weight:500}
+.g-sub{margin:1.2rem 0 2.6rem;font-size:.8rem;letter-spacing:.18em;color:var(--mute)}
+.g-form{display:flex;align-items:stretch;border:1px solid rgba(236,230,220,.22);border-radius:2px;background:rgba(10,9,8,.7);width:min(84vw,330px)}
+.g-form input{flex:1;min-width:0;background:none;border:0;color:var(--ink);font:inherit;font-size:16px;letter-spacing:.14em;padding:.95rem 1rem;outline:none;text-align:center}
+.g-form input::placeholder{color:#5f5a52;letter-spacing:.24em;text-transform:uppercase;font-size:.7rem}
+.g-form button{background:none;border:0;border-left:1px solid rgba(236,230,220,.18);color:var(--saffron);font:inherit;font-size:.68rem;letter-spacing:.26em;text-transform:uppercase;padding:0 1.1rem;cursor:pointer}
+.g-form:focus-within{border-color:rgba(255,153,51,.55)}
+.g-form.no{animation:gshake .5s}
+.g-err{height:1.2rem;margin:.9rem 0 0;font-size:.7rem;letter-spacing:.16em;color:#b86a3a;opacity:0;transition:opacity .3s}
+.g-err.on{opacity:1}
+@keyframes gshake{20%,60%{transform:translateX(-7px)}40%,80%{transform:translateX(7px)}}
+/* celebration: the wish grows, the form goes */
+.gate.party .g-form,.gate.party .g-err,.gate.party .g-sub{opacity:0;pointer-events:none;transition:opacity .6s}
+.gate.party .g-card{transform:translateY(-14vh) scale(1.08)}
+.gate.party .g-card h2{-webkit-text-fill-color:#f3ead9;background:none;text-shadow:0 0 28px rgba(255,153,51,.35)}
+.gate.party .g-date{opacity:1}
+/* the ribbon */
+.rib{position:absolute;left:0;right:0;top:56%;height:58px;margin-top:-29px;display:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.gate.ribbon .rib{display:block}
+.rib:focus{outline:none}
+.rib i{position:absolute;top:0;height:100%;width:50.5%;background:linear-gradient(180deg,#ffb15a 0%,#ff9933 22%,#e07816 60%,#b85a0c 100%);box-shadow:0 10px 30px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,230,190,.6);transform:scaleX(0);transition:transform 1.3s cubic-bezier(.2,.7,.1,1)}
+.rib i::after{content:"";position:absolute;left:0;right:0;top:7px;height:2px;background:rgba(255,236,205,.35);box-shadow:0 38px 0 rgba(120,50,0,.35)}
+.rib .rl{left:0;transform-origin:0 50%}
+.rib .rr{right:0;transform-origin:100% 50%}
+.gate.ribbon .rib i{transform:scaleX(1)}
+.rib svg{position:absolute;left:50%;top:50%;width:150px;height:110px;margin:-55px 0 0 -75px;opacity:0;transform:scale(.4);transition:opacity .6s ease 1.1s,transform .9s cubic-bezier(.3,1.6,.5,1) 1.1s;filter:drop-shadow(0 8px 14px rgba(0,0,0,.5))}
+.gate.ribbon .rib svg{opacity:1;transform:none}
+.rib-cue{position:absolute;left:0;right:0;top:calc(56% + 64px);text-align:center;font-size:.66rem;letter-spacing:.42em;padding-left:.42em;text-transform:uppercase;color:#cfc7b8;opacity:0;transition:opacity .8s ease 1.8s}
+.gate.ribbon .rib-cue{opacity:1;animation:cuePulse 2.4s ease-in-out 2.6s infinite}
+@keyframes cuePulse{0%,100%{opacity:1}50%{opacity:.45}}
+.rib .cut{position:absolute;top:-30px;bottom:-30px;width:2px;left:50%;background:linear-gradient(#fff0,#fff 30%,#fff 70%,#fff0);opacity:0;box-shadow:0 0 18px #fff,0 0 40px #ffb15a}
+.gate.snip .rib .cut{animation:snip .45s ease-out forwards}
+@keyframes snip{0%{opacity:0;transform:scaleY(.1)}40%{opacity:1;transform:scaleY(1)}100%{opacity:0;transform:scaleY(1.2)}}
+.gate.snip .rib .rl{transition:transform 1.6s cubic-bezier(.5,0,.75,0) .25s;transform:translate(-30vw,60vh) rotate(-24deg)}
+.gate.snip .rib .rr{transition:transform 1.6s cubic-bezier(.5,0,.75,0) .25s;transform:translate(30vw,60vh) rotate(24deg)}
+.gate.snip .rib svg{transition:transform 1.5s cubic-bezier(.5,0,.75,0) .2s,opacity 1s ease .6s;transform:translateY(70vh) rotate(40deg);opacity:0}
+.gate.snip .rib-cue,.gate.snip .g-card{opacity:0;transition:opacity .5s}
+.g-skip{position:absolute;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));background:none;border:0;color:#4d4842;font:inherit;font-size:.6rem;letter-spacing:.3em;text-transform:uppercase;cursor:pointer;display:none}
+.gate.ribbon .g-skip{display:block}
 </style>
 </head>
 <body>
+<script>
+/* birthday gate: shown until the passcode "happy birthday" has been entered once in this browser */
+(function(){var d=document.documentElement,done=false;try{done=localStorage.getItem('dk-bday-2026')==='1';}catch(e){}if(!done){d.classList.add('gated');}})();
+</script>
+<div class="gate" id="gate" role="dialog" aria-modal="true" aria-label="Birthday entry">
+  <canvas id="gfx" aria-hidden="true"></canvas>
+  <div class="g-card">
+    <p class="g-date">1 December 2026</p>
+    <h2>Happy Birthday <b>Daksh</b></h2>
+    <p class="g-sub">A gift, waiting behind one word.</p>
+    <form class="g-form" id="gform" autocomplete="off">
+      <input id="gpass" type="password" placeholder="Passcode" aria-label="Passcode" autocomplete="off" autocapitalize="off" spellcheck="false">
+      <button type="submit">Enter</button>
+    </form>
+    <p class="g-err" id="gerr">Not quite. Try again.</p>
+  </div>
+  <div class="rib" id="rib" role="button" tabindex="0" aria-label="Cut the ribbon to open the website">
+    <i class="rl"></i><i class="rr"></i>
+    <svg viewBox="0 0 150 110" aria-hidden="true"><defs><linearGradient id="bw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb862"/><stop offset=".55" stop-color="#ef8420"/><stop offset="1" stop-color="#a94f08"/></linearGradient></defs>
+      <path d="M75,55 C55,20 18,14 12,34 C7,52 40,62 75,55 Z" fill="url(#bw)"/><path d="M75,55 C95,20 132,14 138,34 C143,52 110,62 75,55 Z" fill="url(#bw)"/>
+      <path d="M70,58 L48,104 L60,98 L66,108 L76,62 Z" fill="#c9650f"/><path d="M80,58 L102,104 L90,98 L84,108 L74,62 Z" fill="#c9650f"/>
+      <path d="M33,30 C45,32 60,42 72,52 M117,30 C105,32 90,42 78,52" stroke="#ffd9a6" stroke-opacity=".5" stroke-width="2" fill="none"/>
+      <ellipse cx="75" cy="55" rx="11" ry="10" fill="#e47a18" stroke="#ffcf94" stroke-opacity=".5"/></svg>
+    <span class="cut"></span>
+  </div>
+  <p class="rib-cue" aria-hidden="true">Tap the ribbon</p>
+  <button type="button" class="g-skip" id="gskip">Skip</button>
+</div>
 
 <div class="grain" aria-hidden="true"></div>
 <div class="bar" aria-hidden="true"></div>
@@ -861,6 +940,93 @@ html:not(.js) .cut{position:relative;left:auto;bottom:auto;transform:none;displa
   window.addEventListener('resize',req);
   window.addEventListener('load',req);
   view();tick();
+})();
+
+/* ================= birthday gate ================= */
+(function(){
+  var html=document.documentElement,gate=document.getElementById('gate');
+  if(!gate||!html.classList.contains('gated')){if(gate){gate.parentNode.removeChild(gate);}return;}
+  var form=document.getElementById('gform'),inp=document.getElementById('gpass'),err=document.getElementById('gerr');
+  var rib=document.getElementById('rib'),cv=document.getElementById('gfx'),cx=cv.getContext('2d');
+  var W=0,H=0,DPR=Math.min(window.devicePixelRatio||1,2),B=[],S=[],C=[],mode='idle',t0=performance.now(),actx=null,master=null,real=false,running=true;
+  function size(){W=innerWidth;H=innerHeight;cv.width=Math.round(W*DPR);cv.height=Math.round(H*DPR);cx.setTransform(DPR,0,0,DPR,0,0);}
+  size();addEventListener('resize',size);
+  var COLS=['#ff9933','#f4efe6','#2e8b4e','#e6b54a','#c43a2b','#ff9933','#f4efe6'];
+  function balloon(){var r=16+Math.random()*16;return{x:Math.random()*W,y:H+r*3+Math.random()*H*0.6,r:r,c:COLS[(Math.random()*COLS.length)|0],v:38+Math.random()*48,ph:Math.random()*6.3,a:0.85+Math.random()*0.15};}
+  function sparkle(x,y){return{x:x,y:y,l:0,m:0.7+Math.random()*0.9,s:2+Math.random()*4};}
+  function burst(n){for(var i=0;i<n;i++){var a=Math.random()*6.283,v=120+Math.random()*320;C.push({x:W/2,y:H*0.42,vx:Math.cos(a)*v,vy:Math.sin(a)*v-140,r:Math.random()*6.283,vr:(Math.random()-.5)*12,c:COLS[(Math.random()*COLS.length)|0],l:0,m:2.4+Math.random()*1.6,w:4+Math.random()*4});}}
+  function star(x,y,s,al){cx.globalAlpha=al;cx.fillStyle='#fff4dc';cx.beginPath();cx.moveTo(x,y-s);cx.quadraticCurveTo(x,y,x+s,y);cx.quadraticCurveTo(x,y,x,y+s);cx.quadraticCurveTo(x,y,x-s,y);cx.quadraticCurveTo(x,y,x,y-s);cx.fill();}
+  var last=performance.now();
+  function frame(now){
+    if(!running){return;}
+    requestAnimationFrame(frame);
+    var dt=Math.min(0.05,(now-last)/1000),t=(now-t0)/1000;last=now;
+    cx.clearRect(0,0,W,H);
+    /* quiet idle sparkle while waiting for the passcode */
+    if(mode==='idle'){if(Math.random()<dt*3){S.push(sparkle(Math.random()*W,Math.random()*H*0.8));}}
+    else if(Math.random()<dt*14){S.push(sparkle(Math.random()*W,Math.random()*H));}
+    for(var i=S.length-1;i>=0;i--){var p=S[i];p.l+=dt;if(p.l>p.m){S.splice(i,1);continue;}var f=p.l/p.m;star(p.x,p.y,p.s*Math.sin(Math.PI*f),(mode==='idle'?0.55:0.95)*Math.sin(Math.PI*f));}
+    cx.globalAlpha=1;
+    for(var j=B.length-1;j>=0;j--){var b=B[j];b.y-=b.v*dt;var x=b.x+Math.sin(t*1.3+b.ph)*14;if(b.y<-b.r*4){B.splice(j,1);continue;}
+      cx.globalAlpha=b.a;cx.strokeStyle='rgba(236,230,220,.35)';cx.lineWidth=1;cx.beginPath();cx.moveTo(x,b.y+b.r*1.15);cx.quadraticCurveTo(x+Math.sin(t*2+b.ph)*8,b.y+b.r*2.2,x,b.y+b.r*3.4);cx.stroke();
+      var g=cx.createRadialGradient(x-b.r*0.35,b.y-b.r*0.45,b.r*0.1,x,b.y,b.r*1.2);g.addColorStop(0,'rgba(255,255,255,.75)');g.addColorStop(0.25,b.c);g.addColorStop(1,'rgba(0,0,0,.55)');
+      cx.fillStyle=b.c;cx.beginPath();cx.ellipse(x,b.y,b.r,b.r*1.18,0,0,6.283);cx.fill();cx.fillStyle=g;cx.fill();
+      cx.fillStyle=b.c;cx.beginPath();cx.moveTo(x-3,b.y+b.r*1.22);cx.lineTo(x+3,b.y+b.r*1.22);cx.lineTo(x,b.y+b.r*1.1);cx.fill();}
+    cx.globalAlpha=1;
+    for(var k=C.length-1;k>=0;k--){var q=C[k];q.l+=dt;if(q.l>q.m||q.y>H+20){C.splice(k,1);continue;}q.vy+=260*dt;q.vx*=(1-0.9*dt);q.x+=q.vx*dt;q.y+=q.vy*dt;q.r+=q.vr*dt;
+      cx.save();cx.translate(q.x,q.y);cx.rotate(q.r);cx.globalAlpha=Math.min(1,(q.m-q.l)*1.5);cx.fillStyle=q.c;cx.fillRect(-q.w/2,-q.w/4,q.w,q.w/2*Math.abs(Math.cos(q.r*2))+1);cx.restore();}
+    cx.globalAlpha=1;
+  }
+  requestAnimationFrame(frame);
+
+  /* a short birthday tune, played on soft bells (Web Audio, no file to load) */
+  function tune(){
+    try{actx=new (window.AudioContext||window.webkitAudioContext)();}catch(e){return;}
+    master=actx.createGain();master.gain.value=0.0001;master.connect(actx.destination);
+    master.gain.exponentialRampToValueAtTime(0.5,actx.currentTime+0.15);
+    var N={G4:392,A4:440,B4:493.88,C5:523.25,D5:587.33,E5:659.25,F5:698.46,G5:783.99,C4:261.63,F4:349.23,G3:196,C3:130.81,F3:174.61,E4:329.63};
+    var mel=[['G4',.75],['G4',.25],['A4',1],['G4',1],['C5',1],['B4',2],['G4',.75],['G4',.25],['A4',1],['G4',1],['D5',1],['C5',2],['G4',.75],['G4',.25],['G5',1],['E5',1],['C5',1],['B4',1],['A4',2],['F5',.75],['F5',.25],['E5',1],['C5',1],['D5',1],['C5',3]];
+    var bass=[['C3',3],['G3',3],['G3',3],['C3',3],['C3',3],['F3',3],['C3',1],['G3',2],['C3',3]];
+    var beat=0.42,t=actx.currentTime+0.3;
+    function bell(f,at,d,vol,type){var o=actx.createOscillator(),o2=actx.createOscillator(),g=actx.createGain();o.type=type||'triangle';o.frequency.value=f;o2.type='sine';o2.frequency.value=f*2;
+      g.gain.setValueAtTime(0.0001,at);g.gain.exponentialRampToValueAtTime(vol,at+0.02);g.gain.exponentialRampToValueAtTime(0.0001,at+Math.max(0.5,d*1.6));
+      var g2=actx.createGain();g2.gain.value=0.25;o.connect(g);o2.connect(g2);g2.connect(g);g.connect(master);o.start(at);o2.start(at);o.stop(at+d*1.7+0.6);o2.stop(at+d*1.7+0.6);}
+    var tt=t;mel.forEach(function(n){bell(N[n[0]],tt,n[1]*beat,0.32);tt+=n[1]*beat;});
+    var tb=t+0.75*beat+0.25*beat-0.0001;tb=t+beat;/* bass enters on the downbeat after the pickup */
+    bass.forEach(function(n){bell(N[n[0]],tb,n[1]*beat,0.16,'sine');tb+=n[1]*beat;});
+  }
+  function fadeTune(){if(actx&&master){try{master.gain.cancelScheduledValues(actx.currentTime);master.gain.setValueAtTime(master.gain.value,actx.currentTime);master.gain.exponentialRampToValueAtTime(0.0001,actx.currentTime+2.5);setTimeout(function(){actx.close();},2800);}catch(e){}}}
+
+  function celebrate(){
+    mode='party';gate.classList.add('party');inp.blur();
+    tune();burst(140);
+    for(var i=0;i<26;i++){B.push(balloon());}
+    var more=setInterval(function(){if(mode!=='party'&&mode!=='ribbon'){clearInterval(more);return;}for(var i=0;i<4;i++){B.push(balloon());}},1400);
+    setTimeout(function(){burst(90);},1800);
+    setTimeout(function(){mode='ribbon';gate.classList.add('ribbon');rib.focus({preventScroll:true});},5200);
+  }
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=(inp.value||'').toLowerCase().replace(/[^a-z]/g,'');
+    if(v==='happybirthday'){real=true;err.classList.remove('on');celebrate();}
+    else if(v==='demo'){real=false;err.classList.remove('on');celebrate();}
+    else{err.classList.add('on');form.classList.remove('no');void form.offsetWidth;form.classList.add('no');inp.select();}
+  });
+  function open(){
+    if(mode==='open'){return;}mode='open';
+    if(real){try{localStorage.setItem('dk-bday-2026','1');}catch(e){}}
+    gate.classList.add('snip');burst(120);fadeTune();
+    setTimeout(function(){
+      window.scrollTo(0,0);
+      html.classList.remove('gated');           /* the title card's own animations start fresh from here */
+      gate.classList.add('out');
+      setTimeout(function(){running=false;gate.parentNode&&gate.parentNode.removeChild(gate);},1500);
+    },1500);
+  }
+  rib.addEventListener('click',open);
+  rib.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});
+  document.getElementById('gskip').addEventListener('click',open);
+  setTimeout(function(){try{inp.focus({preventScroll:true});}catch(e){}},600);
 })();
 </script>
 </body>
