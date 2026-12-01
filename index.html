@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daksh Khante | Ironman at 18</title>
+<meta name="description" content="Daksh Khante of Nagpur finished the full-distance Ironman Western Australia on his 18th birthday, 1 December 2024, in 14:14:40.">
+<meta name="theme-color" content="#080706">
+<link rel="canonical" href="https://dakshkhante.in/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dakshkhante.in/">
+<meta property="og:title" content="Daksh Khante | Ironman at 18">
+<meta property="og:description" content="Full-distance Ironman on his 18th birthday. Busselton, Western Australia, 1 December 2024. 14:14:40.">
+<meta property="og:image" content="https://dakshkhante.in/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23080706'/%3E%3Ctext x='32' y='45' font-family='Arial,Helvetica,sans-serif' font-weight='900' font-size='38' text-anchor='middle' fill='%23ff9933'%3ED%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: one pinned, full-bleed dark photograph per race leg; a single line of
+   type sits bottom-left; a race odometer counts the 226 km as the page scrolls. */
+:root{
+  color-scheme: dark;
+  --bg:#080706;
+  --ink:#ece6dc;
+  --mute:#8d8578;
+  --line:#26221d;
+  --saffron:#ff9933;
+  --display:"Big Shoulders Display","Barlow Condensed","Arial Narrow",Impact,sans-serif;
+  --body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --gut:clamp(18px,6vw,84px);
+}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:2px solid var(--saffron);outline-offset:4px;border-radius:2px}
+[hidden]{display:none !important}
+
+/* ---------- home: pinned scenes ---------- */
+.scene{position:relative}
+.pin{position:relative;min-height:100vh;min-height:100svh;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end}
+.pin picture{display:contents}
+.ph{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:50% 50%;transform:scale(var(--s,1)) translate3d(var(--dx,0),0,0);will-change:transform}
+.ph.rv{opacity:var(--rv,1);object-position:50% 38%}
+.js .ph.rv{opacity:var(--rv,0)}
+@media (orientation:portrait){.ph.rv{object-position:100% 40%;transform-origin:100% 22%;transform:scale(var(--s,1))}}
+@media (orientation:landscape){
+  .beat.r{text-align:right}
+  .js .beat.r{max-width:none;left:auto;right:0;width:46vw}
+  .js .beat.r .tag::before{display:none}
+  .beat.r .big.mid{font-size:clamp(2.6rem,6.8vw,6.4rem)}
+  .beat.r .big small{display:block;margin:.3em 0 0}
+}
+@media (orientation:landscape){
+  /* run slide: the runner stands left of centre, so the type moves to the right */
+  .s-run .ph{object-position:50% 0}
+  .js .beat.rr{left:auto;right:0;max-width:none;width:50vw;text-align:right}
+  .js .beat.rr .tag::before{display:none}
+  .s-run .shade{background:linear-gradient(to top,rgba(8,7,6,.94) 0%,rgba(8,7,6,.5) 30%,rgba(8,7,6,.1) 60%,rgba(8,7,6,.3) 100%),linear-gradient(to left,rgba(8,7,6,.78) 0%,rgba(8,7,6,0) 58%)}
+}
+.shade{position:absolute;inset:0;opacity:var(--sh,1);background:linear-gradient(to top,rgba(8,7,6,.94) 0%,rgba(8,7,6,.5) 38%,rgba(8,7,6,.12) 70%,rgba(8,7,6,.3) 100%)}
+.fade{position:absolute;inset:0;background:var(--bg);opacity:var(--f,0);pointer-events:none}
+.beat{position:relative;padding:0 var(--gut) 11vh;max-width:60rem}
+.beat+.beat{padding-top:6vh}
+
+.js .scene{height:190vh}
+.js .scene.long{height:330vh}
+.js .scene.s-hero{height:600vh}
+.js .pin{position:fixed;top:0;left:0;width:100%;height:100%;min-height:0;display:block;background:var(--bg);visibility:hidden;opacity:0}
+.js .beat{position:absolute;left:0;right:0;bottom:0;padding:0 var(--gut) 11vh;opacity:var(--o,0);transform:translateY(calc((1 - var(--o,0)) * 28px));will-change:opacity,transform}
+.js .beat+.beat{padding-top:0}
+
+.big{font-family:var(--display);font-weight:900;line-height:.84;letter-spacing:-.01em;margin:0;text-transform:uppercase;font-size:clamp(4.6rem,23vw,15rem);font-variant-numeric:tabular-nums}
+.big.name{font-size:clamp(5rem,24vw,22rem);margin-left:-.03em;white-space:nowrap;width:max-content}
+.big small{font-size:.34em;letter-spacing:.02em;margin-left:.12em;color:var(--mute);font-weight:700}
+.big.hot{color:var(--saffron)}
+.big.mid{font-size:clamp(3.4rem,15vw,10rem)}
+.tag{margin:1.1rem 0 0;font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);font-weight:500}
+.js .tag::before{content:"";display:inline-block;height:1px;background:var(--saffron);vertical-align:middle;width:calc(var(--o,0) * 30px);margin-right:calc(var(--o,0) * 12px)}
+.tag b{color:var(--saffron);font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:.12em}
+.line{margin:1rem 0 0;max-width:30rem;font-size:1.02rem;color:var(--ink);text-wrap:balance}
+.line span{color:var(--mute)}
+
+/* teaser: a quiet title card in cold steel, before anything is shown */
+.cover{display:none}
+.js .cover{display:block;position:absolute;top:0;left:0;right:0;bottom:0;background:#040405;opacity:var(--tc,1);pointer-events:none}
+.tease{position:relative;padding:18vh var(--gut) 8vh;text-align:center}
+.js .tease{position:absolute;top:0;left:0;right:0;bottom:0;padding:0 var(--gut);display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none;opacity:var(--to,1);transform:scale(calc(1 + (1 - var(--to,1)) * .22))}
+.ash{position:absolute;top:0;left:0;width:100%;height:100%}
+/* night camp under the name: snow peaks, a ridge, a few lit tents. Kept very dim so the black and the stars still lead */
+.camp{position:absolute;left:0;right:0;bottom:0;width:100%;height:52vh;opacity:.58;
+  -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 16%,#000 100%);mask-image:linear-gradient(to bottom,transparent 0,#000 16%,#000 100%)}
+.camp .tents{opacity:.44}
+.js .camp{opacity:0;animation:campIn 6s ease 1.8s forwards}
+.js .camp .halo{animation:lamp 9s ease-in-out infinite;animation-delay:calc(var(--d,0s) * -1.3)}
+@keyframes campIn{to{opacity:.58}}
+@keyframes lamp{0%,100%{opacity:1}45%{opacity:.55}70%{opacity:.85}}
+@media (orientation:landscape){.camp{height:50vh}}
+.tease h1{position:relative;margin:0;padding-left:.62em;white-space:nowrap;font-family:var(--body);font-weight:400;text-transform:uppercase;font-size:clamp(.9rem,4.2vw,1.65rem);letter-spacing:.62em;color:#878c94;
+  background:linear-gradient(100deg,#4d5157 0%,#7d828a 38%,#c4c8ce 50%,#7d828a 62%,#4d5157 100%);background-size:280% 100%;background-position:100% 0;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.js .tease h1{animation:titleIn 2.8s cubic-bezier(.2,.6,.2,1) .2s both,glint 8s ease-in-out 3.2s infinite}
+/* the line under the name burns: ember core, flickering glow, a hot strike running along it, sparks lifting off (canvas) */
+.tease .rule{position:relative;display:block;height:1px;width:min(52vw,270px);margin:1.5rem auto 0;filter:brightness(.8);
+  background:linear-gradient(90deg,transparent 0%,#5a1c06 14%,#e2660f 38%,#ffb25c 50%,#e2660f 62%,#5a1c06 86%,transparent 100%)}
+.tease .rule::before{content:"";position:absolute;left:6%;right:6%;top:-7px;height:15px;border-radius:50%;
+  background:radial-gradient(ellipse at 50% 50%,rgba(255,138,40,.85) 0%,rgba(255,110,20,.35) 45%,rgba(255,90,10,0) 72%);filter:blur(5px);opacity:.7}
+.tease .rule::after{content:"";position:absolute;left:0;right:0;top:-1px;height:3px;border-radius:2px;
+  background:linear-gradient(90deg,rgba(255,236,200,0) 0%,rgba(255,236,200,0) 42%,rgba(255,170,80,.9) 47%,#fff3dc 50%,rgba(255,170,80,.9) 53%,rgba(255,236,200,0) 58%,rgba(255,236,200,0) 100%);
+  background-size:300% 100%;background-position:100% 0;background-repeat:no-repeat;filter:blur(.4px);
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent);mask-image:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent)}
+.js .tease .rule{animation:grow 2.2s cubic-bezier(.2,.7,.1,1) 1.2s both}
+.js .tease .rule::before{opacity:0;animation:lit 3s ease 2.2s forwards,flick 7s ease-in-out 5.2s infinite}
+.js .tease .rule::after{opacity:0;animation:strike 9s cubic-bezier(.45,0,.3,1) 3.4s infinite}
+@keyframes lit{to{opacity:.7}}
+@keyframes flick{0%,100%{opacity:.7}30%{opacity:.95}55%{opacity:.6}80%{opacity:.88}}
+@keyframes strike{0%{background-position:100% 0;opacity:0}14%{opacity:.85}52%{opacity:.85}68%,100%{background-position:0% 0;opacity:0}}
+.cue{position:absolute;left:0;right:0;bottom:max(5vh,34px);display:flex;flex-direction:column;align-items:center;gap:.7rem;font-size:.62rem;letter-spacing:.42em;padding-left:.42em;text-transform:uppercase;color:#5d6168}
+.cue i{display:block;width:1px;height:44px;background:#22242a;position:relative;overflow:hidden}
+.cue i::after{content:"";position:absolute;top:0;left:0;right:0;bottom:0;background:var(--saffron);transform:translateY(-100%);animation:drop 2.4s cubic-bezier(.6,0,.2,1) infinite}
+html:not(.js) .cue{display:none}
+@keyframes titleIn{from{opacity:0;letter-spacing:1.15em;filter:blur(7px)}to{opacity:1;letter-spacing:.62em;filter:blur(0)}}
+@keyframes glint{0%,100%{background-position:100% 0}50%{background-position:0% 0}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes drop{0%{transform:translateY(-100%)}60%,100%{transform:translateY(100%)}}
+@keyframes slide{0%{transform:translateX(-100%)}55%,100%{transform:translateX(100%)}}
+@keyframes rise{from{opacity:0;transform:translateY(.32em)}to{opacity:1;transform:none}}
+@keyframes jitter{0%{transform:translate(0,0)}25%{transform:translate(-2%,1.5%)}50%{transform:translate(1.5%,-2%)}75%{transform:translate(-1.5%,-1%)}100%{transform:translate(0,0)}}
+.js .name span{display:inline-block;animation:rise 1s cubic-bezier(.2,.7,.1,1) both;animation-delay:calc(var(--i) * 80ms + 120ms)}
+.js .scene[data-scene="hero"] .beat:first-of-type .tag{animation:rise .9s ease both;animation-delay:.75s}
+/* film grain, drifting slowly */
+.grain{position:fixed;top:-6%;left:-6%;width:112%;height:112%;z-index:50;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:jitter 1.1s steps(5) infinite}
+html:not(.js) .grain{display:none}
+
+/* race odometer + progress hairline */
+.bar{position:fixed;left:0;top:0;height:2px;width:100%;background:var(--saffron);transform-origin:0 50%;transform:scaleX(var(--prog,0));z-index:60}
+.odo{position:fixed;left:var(--gut);bottom:3.4vh;z-index:60;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--mute);font-variant-numeric:tabular-nums;opacity:var(--odo,0);transition:opacity .4s;pointer-events:none}
+.odo b{color:var(--ink);font-weight:600}
+.odo em{font-style:normal;color:var(--saffron);margin-left:.9em}
+html:not(.js) .odo,html:not(.js) .bar{display:none}
+
+/* dark base under the closing text, so it reads against the bright finish photo */
+.scrim{position:absolute;top:0;left:0;right:0;bottom:0;opacity:var(--rv,1);pointer-events:none;
+  background:linear-gradient(to top,rgba(4,4,5,.98) 0%,rgba(4,4,5,.95) 24%,rgba(4,4,5,.78) 36%,rgba(4,4,5,.35) 48%,rgba(4,4,5,0) 60%)}
+.beat.r .tag{color:#b9b2a6}
+.beat.r .big,.beat.r .tag{text-shadow:0 1px 18px rgba(0,0,0,.75)}
+@media (orientation:landscape){
+  .scrim{background:radial-gradient(ellipse 62% 80% at 100% 100%,rgba(4,4,5,.97) 0%,rgba(4,4,5,.9) 38%,rgba(4,4,5,.55) 58%,rgba(4,4,5,0) 78%)}
+}
+/* end menu: plain text links on one centred line at the foot of the final image */
+.more{position:absolute;left:0;right:0;bottom:0;z-index:3;display:flex;flex-wrap:nowrap;justify-content:center;align-items:center;
+  gap:clamp(8px,3.3vw,44px);padding:2.2rem 12px calc(1.5rem + env(safe-area-inset-bottom,0px));
+  background:linear-gradient(to top,rgba(4,4,5,.92) 0%,rgba(4,4,5,.7) 45%,rgba(4,4,5,0) 100%)}
+.more a{white-space:nowrap;font-size:clamp(.44rem,2.15vw,.68rem);letter-spacing:.14em;text-transform:uppercase;color:#cfc8bc;text-decoration:none;padding:.7rem 0}
+.more a:hover,.more a:focus-visible{color:var(--saffron);outline:none}
+.js .more a{opacity:0;transform:translateY(8px);pointer-events:none;transition:opacity .8s ease,transform .8s ease,color .2s;transition-delay:calc(var(--i,0) * 90ms),calc(var(--i,0) * 90ms),0s}
+.js .more.in a{opacity:1;transform:none;pointer-events:auto}
+.js .beat.r{padding-bottom:calc(4.2rem + 3vh + env(safe-area-inset-bottom,0px))}
+@media (orientation:landscape){
+  .more a{letter-spacing:.22em}
+  .js .beat.r{padding-bottom:calc(4.2rem + 4vh)}
+}
+.page:not([hidden]) h1{animation:rise .7s cubic-bezier(.2,.7,.1,1) both}
+.page:not([hidden]) .rows li,.page:not([hidden]) .shots figure{animation:rise .7s ease both}
+.page:not([hidden]) .rows li:nth-child(1),.page:not([hidden]) .shots figure:nth-child(1){animation-delay:.08s}
+.page:not([hidden]) .rows li:nth-child(2),.page:not([hidden]) .shots figure:nth-child(2){animation-delay:.16s}
+.page:not([hidden]) .rows li:nth-child(3),.page:not([hidden]) .shots figure:nth-child(3){animation-delay:.24s}
+.page:not([hidden]) .rows li:nth-child(4),.page:not([hidden]) .shots figure:nth-child(4){animation-delay:.32s}
+.page:not([hidden]) .rows li:nth-child(n+5){animation-delay:.4s}
+
+/* hero text: dim steel, pulled slowly into focus */
+.js .beat.slow{filter:blur(calc((1 - var(--o,0)) * 9px));transform:translateY(calc((1 - var(--o,0)) * 14px)) scale(calc(1 + (1 - var(--o,0)) * .05));transform-origin:0 100%}
+.stage .big.name{color:#a9adb4;background:linear-gradient(180deg,#d2d5da 0%,#9a9fa6 42%,#585c63 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.stage .tag{color:#7a7f87}
+.stage .big.hot{color:#e8872a}
+/* hero: cut-out rider on a living dark stage */
+.stage{background:radial-gradient(58% 40% at var(--gx,50%) 36%,rgba(255,140,40,calc(.11 * var(--gl,1))),rgba(255,140,40,calc(.025 * var(--gl,1))) 55%,transparent 75%),#050505}
+.fx{position:absolute;inset:0;width:100%;height:100%}
+.cut{position:absolute;left:50%;bottom:27vh;height:62vh;width:auto;max-width:none;transform:translateX(-50%) scale(var(--cs,1));transform-origin:50% 70%;filter:brightness(var(--cb,1)) drop-shadow(0 0 30px rgba(255,140,40,.12))}
+.stage .shade{background:linear-gradient(to top,rgba(8,7,6,.96) 0%,rgba(8,7,6,.72) 22%,rgba(8,7,6,0) 46%)}
+@media (orientation:landscape){
+  .stage{--gx:72%}
+  .cut{left:72%;bottom:3vh;height:90vh}
+  .stage .shade{background:linear-gradient(to top,rgba(8,7,6,.9) 0%,rgba(8,7,6,0) 30%),linear-gradient(to right,rgba(8,7,6,.55) 0%,rgba(8,7,6,0) 55%)}
+}
+html:not(.js) .cut{position:relative;left:auto;bottom:auto;transform:none;display:block;margin:6vh auto 0;height:56vh}
+
+/* ---------- sub-pages ---------- */
+.page{min-height:100vh;padding:clamp(28px,7vh,72px) var(--gut) 14vh;max-width:64rem}
+.back{display:inline-block;font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:var(--mute);text-decoration:none;padding:.4rem 0}
+.back:hover{color:var(--saffron)}
+.page h1{font-family:var(--display);font-weight:900;text-transform:uppercase;line-height:.88;overflow-wrap:anywhere;font-size:clamp(2.6rem,10.5vw,8rem);margin:8vh 0 1.2rem;text-wrap:balance}
+.page .lede{max-width:36rem;color:var(--mute);margin:0 0 3.4rem}
+.rows{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.rows li{display:grid;grid-template-columns:6.2rem 1fr;gap:.4rem 1.6rem;padding:1.5rem 0;border-bottom:1px solid var(--line)}
+.rows .when{font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:var(--saffron);font-variant-numeric:tabular-nums;padding-top:.32rem}
+.rows h2{font-size:1.14rem;font-weight:600;margin:0 0 .3rem;line-height:1.3}
+.rows p{margin:0;color:var(--mute);max-width:38rem}
+.rows .src{font-size:.82rem;margin-top:.35rem}
+.splits{display:flex;flex-wrap:wrap;gap:.9rem 2.4rem;margin-top:1rem}
+.splits div{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+.splits strong{display:block;font-family:var(--display);font-weight:900;font-size:2.1rem;letter-spacing:.01em;color:var(--ink);line-height:1.05;font-variant-numeric:tabular-nums}
+.splits .tot strong{color:var(--saffron)}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:0 0 3.2rem}
+.shots figure{margin:0}
+.shots img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:2px}
+.shots figcaption{font-size:.76rem;color:var(--mute);margin-top:.5rem;letter-spacing:.04em}
+/* about */
+.bio{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,56px);align-items:start;margin:0 0 3.2rem}
+.bio img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 30%;border-radius:2px}
+.bio p{margin:0 0 1.1rem;max-width:34rem}
+.bio p:first-child{font-size:1.14rem;color:var(--ink)}
+.bio p{color:#b9b2a6}
+/* gallery */
+.page.wide{max-width:88rem}
+.gal{columns:2;column-gap:10px}
+.gal button{display:block;width:100%;margin:0 0 10px;padding:0;border:0;background:#131110;cursor:zoom-in;break-inside:avoid;border-radius:2px;overflow:hidden}
+.gal img{display:block;width:100%;height:auto;transition:transform .6s cubic-bezier(.2,.7,.1,1),filter .4s}
+.gal button:hover img,.gal button:focus-visible img{transform:scale(1.03);filter:brightness(1.12)}
+.gal button:focus-visible{outline:1px solid var(--saffron);outline-offset:2px}
+@media (min-width:760px){.gal{columns:3;column-gap:14px}.gal button{margin-bottom:14px}}
+@media (min-width:1240px){.gal{columns:4}}
+.lb{position:fixed;top:0;left:0;width:100%;height:100%;z-index:90;background:rgba(4,4,5,.97);display:flex;align-items:center;justify-content:center;touch-action:pan-y}
+.lb[hidden]{display:none}
+.lb img{max-width:100%;max-height:calc(100% - 7.5rem);object-fit:contain;animation:lbin .35s ease both}
+@keyframes lbin{from{opacity:0;transform:scale(.985)}to{opacity:1;transform:none}}
+.lb p{position:absolute;left:0;right:0;bottom:calc(1.1rem + env(safe-area-inset-bottom,0px));margin:0;text-align:center;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);padding:0 4rem}
+.lb p b{color:var(--ink);font-weight:500;margin-right:1em;font-variant-numeric:tabular-nums}
+.lb button{position:absolute;background:none;border:0;color:var(--ink);font:inherit;cursor:pointer;padding:1rem 1.1rem;letter-spacing:.2em;text-transform:uppercase;font-size:.72rem}
+.lb button:hover{color:var(--saffron)}
+.lb .x{top:.4rem;right:.3rem}
+.lb .pv,.lb .nx{top:50%;transform:translateY(-50%);font-size:1.7rem;letter-spacing:0;padding:1.6rem .9rem;color:rgba(236,230,220,.7)}
+.lb .pv{left:0}.lb .nx{right:0}
+/* next race */
+.count{margin:0 0 2.6rem;font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:var(--mute)}
+.count strong{display:block;font-family:var(--display);font-weight:900;font-size:clamp(5.5rem,30vw,15rem);line-height:.82;letter-spacing:.01em;color:var(--saffron);font-variant-numeric:tabular-nums;margin-bottom:.9rem}
+/* menu repeated at the foot of each sub-page */
+.subnav{display:flex;flex-wrap:wrap;justify-content:center;gap:.2rem 2rem;margin-top:5rem;padding-top:1.6rem;border-top:1px solid var(--line)}
+.subnav a{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);text-decoration:none;padding:.6rem 0}
+.subnav a:hover{color:var(--saffron)}
+.subnav a[aria-current]{color:var(--ink)}
+.note{margin-top:3rem;font-size:.82rem;color:#6d665b;max-width:38rem}
+@media (max-width:520px){
+  .rows li{grid-template-columns:1fr}
+  .shots{grid-template-columns:1fr}
+  .bio{grid-template-columns:1fr}
+  .bio img{aspect-ratio:4/5}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none !important;transition:none !important}
+}
+</style>
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="bar" aria-hidden="true"></div>
+<div class="odo" aria-hidden="true">km <b id="km">000.0</b><em id="leg">Start</em></div>
+
+<main id="home">
+
+  <section class="scene long s-hero" data-scene="hero">
+    <div class="pin stage">
+      <canvas class="fx" aria-hidden="true"></canvas>
+      <img class="cut" src="img/hero-cut.webp" alt="Daksh head-on in a racing tuck on his bike, helmet down, cut out against a dark background">
+      <div class="shade"></div>
+      <div class="beat slow" data-a="0.46" data-b="0.7">
+        <p class="big name">Daksh</p>
+        <p class="tag">World&rsquo;s youngest Ironman</p>
+      </div>
+      <div class="beat slow" data-a="0.78" data-b="2">
+        <p class="big hot"><span data-count="18">18</span></p>
+        <p class="line">Race day was his 18th birthday. <span>Busselton, Western Australia. 1 December 2024.</span></p>
+      </div>
+      <div class="fade"></div>
+      <div class="cover" aria-hidden="true"></div>
+      <div class="tease">
+        <svg class="camp" viewBox="-400 0 2000 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="cFar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a303b"/><stop offset=".42" stop-color="#151920"/><stop offset="1" stop-color="#060709"/></linearGradient>
+            <linearGradient id="cMid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1e26"/><stop offset=".5" stop-color="#0c0e12"/><stop offset="1" stop-color="#050607"/></linearGradient>
+            <linearGradient id="cGnd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12151a"/><stop offset=".5" stop-color="#08090b"/><stop offset="1" stop-color="#040405"/></linearGradient>
+            <linearGradient id="cShade" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#030304" stop-opacity=".78"/><stop offset="1" stop-color="#030304" stop-opacity=".25"/></linearGradient>
+            <radialGradient id="cHalo"><stop offset="0" stop-color="#ff9a3c" stop-opacity=".34"/><stop offset=".5" stop-color="#ff7a1e" stop-opacity=".1"/><stop offset="1" stop-color="#ff7a1e" stop-opacity="0"/></radialGradient>
+            <radialGradient id="cTentA" cx=".5" cy=".95" r=".95"><stop offset="0" stop-color="#ffc277"/><stop offset=".55" stop-color="#d9731f"/><stop offset="1" stop-color="#6b2c08"/></radialGradient>
+            <radialGradient id="cTentB" cx=".5" cy=".95" r=".95"><stop offset="0" stop-color="#ffe0a0"/><stop offset=".55" stop-color="#c98a2a"/><stop offset="1" stop-color="#5a3a0c"/></radialGradient>
+          </defs>
+          <!-- far range: the big peak and its neighbours, snow fading down the faces -->
+          <path d="M-400,520 L-400,372 L-340,330 L-290,352 L-220,286 L-170,310 L-110,262 L-60,330 L0,392 L70,352 L128,376 L205,318 L262,344 L330,268 L372,292 L432,232 L486,262 L548,178 L592,150 L648,96 L688,150 L716,168 L748,146 L792,214 L838,238 L878,198 L930,270 L986,296 L1040,262 L1104,330 L1160,312 L1200,348 L1250,300 L1310,326 L1370,250 L1420,290 L1480,334 L1540,300 L1600,352 L1600,520 Z" fill="url(#cFar)"/>
+          <!-- shadowed faces (light comes from the left) -->
+          <path d="M648,96 L688,150 L716,168 L748,146 L792,214 L838,238 L800,330 L742,300 L706,360 L676,270 L660,190 Z" fill="url(#cShade)"/>
+          <path d="M878,198 L930,270 L986,296 L1040,262 L1104,330 L1160,312 L1200,348 L1200,440 L1040,400 L960,360 L905,290 Z" fill="url(#cShade)"/>
+          <path d="M330,268 L372,292 L432,232 L486,262 L470,330 L420,300 L380,350 L350,310 Z" fill="url(#cShade)" opacity=".8"/>
+          <path d="M70,352 L128,376 L205,318 L262,344 L240,410 L170,390 L110,420 Z" fill="url(#cShade)" opacity=".7"/>
+          <path d="M-110,262 L-60,330 L0,392 L-30,430 L-90,380 L-120,330 Z" fill="url(#cShade)" opacity=".8"/>
+          <path d="M-220,286 L-170,310 L-150,370 L-200,400 L-230,340 Z" fill="url(#cShade)" opacity=".6"/>
+          <path d="M1370,250 L1420,290 L1480,334 L1540,300 L1600,352 L1600,430 L1470,410 L1400,350 Z" fill="url(#cShade)"/>
+          <path d="M1250,300 L1310,326 L1300,380 L1262,360 Z" fill="url(#cShade)" opacity=".6"/>
+          <!-- moonlit ridge line and a few snow gullies -->
+          <path d="M-400,372 L-340,330 L-290,352 L-220,286 L-170,310 L-110,262 L-60,330 L0,392 L70,352 L128,376 L205,318 L262,344 L330,268 L372,292 L432,232 L486,262 L548,178 L592,150 L648,96 L688,150 L716,168 L748,146 L792,214 L838,238 L878,198 L930,270 L986,296 L1040,262 L1104,330 L1160,312 L1200,348 L1250,300 L1310,326 L1370,250 L1420,290 L1480,334 L1540,300 L1600,352" fill="none" stroke="#c9d2e4" stroke-opacity=".3" stroke-width="1.3" stroke-linejoin="round"/>
+          <path d="M648,96 L636,150 L612,198 L620,250 M592,150 L574,214 L582,262 M548,178 L520,236 M432,232 L414,284 M878,198 L866,250 L880,292 M205,318 L196,362 M-110,262 L-126,312 L-118,350 M-220,286 L-232,330 M1370,250 L1354,304 L1362,344 M1040,262 L1030,300" fill="none" stroke="#b9c3d6" stroke-opacity=".14" stroke-width="1.6" stroke-linecap="round"/>
+          <!-- nearer ridge -->
+          <path d="M-400,520 L-400,430 L-330,408 L-250,436 L-170,400 L-90,432 L0,440 L60,416 L130,438 L210,398 L290,430 L360,404 L450,444 L540,424 L640,452 L720,418 L800,446 L880,410 L960,440 L1050,402 L1130,432 L1200,412 L1280,440 L1360,404 L1450,436 L1530,410 L1600,430 L1600,520 Z" fill="url(#cMid)"/>
+          <path d="M-400,430 L-330,408 L-250,436 L-170,400 L-90,432 L0,440 L60,416 L130,438 L210,398 L290,430 L360,404 L450,444 L540,424 L640,452 L720,418 L800,446 L880,410 L960,440 L1050,402 L1130,432 L1200,412 L1280,440 L1360,404 L1450,436 L1530,410 L1600,430" fill="none" stroke="#aab4c8" stroke-opacity=".16" stroke-width="1"/>
+          <!-- the camp on the snow -->
+          <path d="M-400,480 C-280,470 -120,490 0,484 C120,470 230,478 340,472 C450,466 520,480 620,476 C720,472 830,462 940,470 C1040,477 1130,468 1200,474 C1320,482 1460,466 1600,478 L1600,520 L-400,520 Z" fill="url(#cGnd)"/>
+          <path d="M-400,480 C-280,470 -120,490 0,484 C120,470 230,478 340,472 C450,466 520,480 620,476 C720,472 830,462 940,470 C1040,477 1130,468 1200,474 C1320,482 1460,466 1600,478" fill="none" stroke="#aab4c8" stroke-opacity=".12" stroke-width="1"/>
+          <g class="tents">
+            <g transform="translate(462 480) scale(0.90)"><ellipse class="halo" style="--d:0s" cx="0" cy="-4" rx="46" ry="24" fill="url(#cHalo)"/><path d="M-17,0 C-16,-13 -8,-19 0,-19 C8,-19 16,-13 17,0 Z" fill="url(#cTentA)"/><path d="M0,-19 C-3,-12 -5,-6 -6,0 M0,-19 C3,-12 5,-6 6,0" fill="none" stroke="#1a0c04" stroke-opacity=".55" stroke-width="1"/><path d="M-17,0 L-23,3 M17,0 L23,3" stroke="#2a2f38" stroke-opacity=".5" stroke-width=".8"/></g>
+            <g transform="translate(508 485) scale(1.15)"><ellipse class="halo" style="--d:3s" cx="0" cy="-4" rx="46" ry="24" fill="url(#cHalo)"/><path d="M-17,0 C-16,-13 -8,-19 0,-19 C8,-19 16,-13 17,0 Z" fill="url(#cTentB)"/><path d="M0,-19 C-3,-12 -5,-6 -6,0 M0,-19 C3,-12 5,-6 6,0" fill="none" stroke="#1a0c04" stroke-opacity=".55" stroke-width="1"/><path d="M-17,0 L-23,3 M17,0 L23,3" stroke="#2a2f38" stroke-opacity=".5" stroke-width=".8"/></g>
+            <g transform="translate(716 482) scale(1.20)"><ellipse class="halo" style="--d:5s" cx="0" cy="-4" rx="46" ry="24" fill="url(#cHalo)"/><path d="M-17,0 C-16,-13 -8,-19 0,-19 C8,-19 16,-13 17,0 Z" fill="url(#cTentA)"/><path d="M0,-19 C-3,-12 -5,-6 -6,0 M0,-19 C3,-12 5,-6 6,0" fill="none" stroke="#1a0c04" stroke-opacity=".55" stroke-width="1"/><path d="M-17,0 L-23,3 M17,0 L23,3" stroke="#2a2f38" stroke-opacity=".5" stroke-width=".8"/></g>
+            <g transform="translate(772 478) scale(0.85)"><ellipse class="halo" style="--d:1s" cx="0" cy="-4" rx="46" ry="24" fill="url(#cHalo)"/><path d="M-17,0 C-16,-13 -8,-19 0,-19 C8,-19 16,-13 17,0 Z" fill="url(#cTentB)"/><path d="M0,-19 C-3,-12 -5,-6 -6,0 M0,-19 C3,-12 5,-6 6,0" fill="none" stroke="#1a0c04" stroke-opacity=".55" stroke-width="1"/><path d="M-17,0 L-23,3 M17,0 L23,3" stroke="#2a2f38" stroke-opacity=".5" stroke-width=".8"/></g>
+            <g transform="translate(866 476) scale(0.70)"><ellipse class="halo" style="--d:6s" cx="0" cy="-4" rx="46" ry="24" fill="url(#cHalo)"/><path d="M-17,0 C-16,-13 -8,-19 0,-19 C8,-19 16,-13 17,0 Z" fill="url(#cTentA)"/><path d="M0,-19 C-3,-12 -5,-6 -6,0 M0,-19 C3,-12 5,-6 6,0" fill="none" stroke="#1a0c04" stroke-opacity=".55" stroke-width="1"/><path d="M-17,0 L-23,3 M17,0 L23,3" stroke="#2a2f38" stroke-opacity=".5" stroke-width=".8"/></g>
+            <g transform="translate(350 480) scale(0.70)"><ellipse class="halo" style="--d:4s" cx="0" cy="-4" rx="46" ry="24" fill="url(#cHalo)"/><path d="M-17,0 C-16,-13 -8,-19 0,-19 C8,-19 16,-13 17,0 Z" fill="url(#cTentB)"/><path d="M0,-19 C-3,-12 -5,-6 -6,0 M0,-19 C3,-12 5,-6 6,0" fill="none" stroke="#1a0c04" stroke-opacity=".55" stroke-width="1"/><path d="M-17,0 L-23,3 M17,0 L23,3" stroke="#2a2f38" stroke-opacity=".5" stroke-width=".8"/></g>
+            <g transform="translate(214 484) scale(0.90)"><ellipse class="halo" style="--d:2s" cx="0" cy="-4" rx="46" ry="24" fill="url(#cHalo)"/><path d="M-17,0 C-16,-13 -8,-19 0,-19 C8,-19 16,-13 17,0 Z" fill="url(#cTentA)"/><path d="M0,-19 C-3,-12 -5,-6 -6,0 M0,-19 C3,-12 5,-6 6,0" fill="none" stroke="#1a0c04" stroke-opacity=".55" stroke-width="1"/><path d="M-17,0 L-23,3 M17,0 L23,3" stroke="#2a2f38" stroke-opacity=".5" stroke-width=".8"/></g>
+            <g transform="translate(1010 480) scale(0.95)"><ellipse class="halo" style="--d:7s" cx="0" cy="-4" rx="46" ry="24" fill="url(#cHalo)"/><path d="M-17,0 C-16,-13 -8,-19 0,-19 C8,-19 16,-13 17,0 Z" fill="url(#cTentB)"/><path d="M0,-19 C-3,-12 -5,-6 -6,0 M0,-19 C3,-12 5,-6 6,0" fill="none" stroke="#1a0c04" stroke-opacity=".55" stroke-width="1"/><path d="M-17,0 L-23,3 M17,0 L23,3" stroke="#2a2f38" stroke-opacity=".5" stroke-width=".8"/></g>
+            <g transform="translate(-70 488) scale(0.80)"><ellipse class="halo" style="--d:1s" cx="0" cy="-4" rx="46" ry="24" fill="url(#cHalo)"/><path d="M-17,0 C-16,-13 -8,-19 0,-19 C8,-19 16,-13 17,0 Z" fill="url(#cTentA)"/><path d="M0,-19 C-3,-12 -5,-6 -6,0 M0,-19 C3,-12 5,-6 6,0" fill="none" stroke="#1a0c04" stroke-opacity=".55" stroke-width="1"/><path d="M-17,0 L-23,3 M17,0 L23,3" stroke="#2a2f38" stroke-opacity=".5" stroke-width=".8"/></g>
+            <g transform="translate(-190 486) scale(1.00)"><ellipse class="halo" style="--d:5s" cx="0" cy="-4" rx="46" ry="24" fill="url(#cHalo)"/><path d="M-17,0 C-16,-13 -8,-19 0,-19 C8,-19 16,-13 17,0 Z" fill="url(#cTentB)"/><path d="M0,-19 C-3,-12 -5,-6 -6,0 M0,-19 C3,-12 5,-6 6,0" fill="none" stroke="#1a0c04" stroke-opacity=".55" stroke-width="1"/><path d="M-17,0 L-23,3 M17,0 L23,3" stroke="#2a2f38" stroke-opacity=".5" stroke-width=".8"/></g>
+            <g transform="translate(1180 478) scale(0.80)"><ellipse class="halo" style="--d:3s" cx="0" cy="-4" rx="46" ry="24" fill="url(#cHalo)"/><path d="M-17,0 C-16,-13 -8,-19 0,-19 C8,-19 16,-13 17,0 Z" fill="url(#cTentA)"/><path d="M0,-19 C-3,-12 -5,-6 -6,0 M0,-19 C3,-12 5,-6 6,0" fill="none" stroke="#1a0c04" stroke-opacity=".55" stroke-width="1"/><path d="M-17,0 L-23,3 M17,0 L23,3" stroke="#2a2f38" stroke-opacity=".5" stroke-width=".8"/></g>
+            <g transform="translate(1290 482) scale(1.05)"><ellipse class="halo" style="--d:0s" cx="0" cy="-4" rx="46" ry="24" fill="url(#cHalo)"/><path d="M-17,0 C-16,-13 -8,-19 0,-19 C8,-19 16,-13 17,0 Z" fill="url(#cTentB)"/><path d="M0,-19 C-3,-12 -5,-6 -6,0 M0,-19 C3,-12 5,-6 6,0" fill="none" stroke="#1a0c04" stroke-opacity=".55" stroke-width="1"/><path d="M-17,0 L-23,3 M17,0 L23,3" stroke="#2a2f38" stroke-opacity=".5" stroke-width=".8"/></g>
+            <g transform="translate(1420 476) scale(0.75)"><ellipse class="halo" style="--d:6s" cx="0" cy="-4" rx="46" ry="24" fill="url(#cHalo)"/><path d="M-17,0 C-16,-13 -8,-19 0,-19 C8,-19 16,-13 17,0 Z" fill="url(#cTentA)"/><path d="M0,-19 C-3,-12 -5,-6 -6,0 M0,-19 C3,-12 5,-6 6,0" fill="none" stroke="#1a0c04" stroke-opacity=".55" stroke-width="1"/><path d="M-17,0 L-23,3 M17,0 L23,3" stroke="#2a2f38" stroke-opacity=".5" stroke-width=".8"/></g>
+            <!-- a line of prayer flags between two poles -->
+            <path d="M628,484 L628,454 M700,483 L700,456" stroke="#2c313a" stroke-width="1"/>
+            <path d="M628,455 Q664,472 700,457" fill="none" stroke="#3a404b" stroke-width=".7"/>
+            <g opacity=".5"><path d="M634,461 l5,0 l-2.5,6z" fill="#3f6fb0"/><path d="M643,464 l5,0 l-2.5,6z" fill="#d8d8d8"/><path d="M652,466 l5,0 l-2.5,6z" fill="#b23a2e"/><path d="M661,467 l5,0 l-2.5,6z" fill="#3f8a4e"/><path d="M670,467 l5,0 l-2.5,6z" fill="#c9a02c"/><path d="M679,466 l5,0 l-2.5,6z" fill="#3f6fb0"/><path d="M688,464 l5,0 l-2.5,6z" fill="#d8d8d8"/></g>
+          </g>
+        </svg>
+        <canvas class="ash" aria-hidden="true"></canvas>
+        <h1>Daksh Khante</h1>
+        <i class="rule"></i>
+        <div class="cue" aria-hidden="true">Scroll<i></i></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="scene" data-scene="swim" data-km0="0" data-km1="3.8" data-leg="Swim">
+    <div class="pin">
+      <picture><source media="(orientation:portrait)" srcset="img/swim-p.jpg"><img class="ph" src="img/swim-l.jpg" alt="Swimmer in a wetsuit leaving the water, one arm raised against the sky"></picture>
+      <div class="shade"></div>
+      <div class="beat" data-a="0.12" data-b="2">
+        <p class="big"><span data-count="3.8" data-dec="1">3.8</span><small>km</small></p>
+        <p class="tag">Swim <b>1:34:28</b></p>
+      </div>
+      <div class="fade"></div>
+    </div>
+  </section>
+
+  <section class="scene" data-scene="bike" data-km0="3.8" data-km1="183.8" data-leg="Bike">
+    <div class="pin">
+      <picture><source media="(orientation:portrait)" srcset="img/bike-p.jpg"><img class="ph" src="img/bike-l.jpg" alt="Rider tucked low on a road bike, side on, against dry grass"></picture>
+      <div class="shade"></div>
+      <div class="beat" data-a="0.12" data-b="2">
+        <p class="big"><span data-count="180">180</span><small>km</small></p>
+        <p class="tag">Bike <b>6:40:26</b></p>
+      </div>
+      <div class="fade"></div>
+    </div>
+  </section>
+
+  <section class="scene s-run" data-scene="run" data-km0="183.8" data-km1="226" data-leg="Run">
+    <div class="pin">
+      <picture><source media="(orientation:portrait)" srcset="img/run-p.jpg"><img class="ph" src="img/run-l.jpg" alt="Daksh running in cap and sunglasses, race number 5333, spectators out of focus behind the barrier"></picture>
+      <div class="shade"></div>
+      <div class="beat rr" data-a="0.12" data-b="2">
+        <p class="big"><span data-count="42.2" data-dec="1">42.2</span><small>km</small></p>
+        <p class="tag">Run <b>5:36:16</b></p>
+      </div>
+      <div class="fade"></div>
+    </div>
+  </section>
+
+  <section class="scene long" data-scene="finish">
+    <div class="pin">
+      <picture><source media="(orientation:portrait)" srcset="img/finish-p.jpg"><img class="ph" src="img/finish-l.jpg" alt="Daksh laughing at the night finish on the red carpet, the Indian flag held overhead"></picture>
+      <picture><source media="(orientation:portrait)" srcset="img/reveal-p.jpg"><img class="ph rv" src="img/reveal-l.jpg" alt="Daksh smiling at the finish arch with the Indian flag on his shoulders; the screen above reads D Khante 14:14:40"></picture>
+      <div class="shade"></div>
+      <div class="scrim"></div>
+      <div class="beat" data-a="0.05" data-b="0.45">
+        <p class="big mid hot" id="clock">14:14:40</p>
+        <p class="tag">Finish. After dark, flag overhead.</p>
+      </div>
+      <div class="beat r" data-a="0.62" data-b="2">
+        <p class="big mid">Ironman<small>at 18</small></p>
+        <p class="tag">World&rsquo;s youngest <b>14:14:40</b></p>
+      </div>
+      <div class="fade"></div>
+      <nav class="more" aria-label="More">
+        <a href="#about" style="--i:0">About</a>
+        <a href="#achievements" style="--i:1">Achievements</a>
+        <a href="#journey" style="--i:2">Journey</a>
+        <a href="#gallery" style="--i:3">Gallery</a>
+        <a href="#next" style="--i:4">Next race</a>
+        <a href="#news" style="--i:5">News</a>
+      </nav>
+    </div>
+  </section>
+
+</main>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Photo">
+  <img id="lbimg" alt="">
+  <p><b id="lbn"></b><span id="lbc"></span></p>
+  <button type="button" class="x" id="lbx">Close</button>
+  <button type="button" class="pv" id="lbp" aria-label="Previous photo">&#8249;</button>
+  <button type="button" class="nx" id="lbnx" aria-label="Next photo">&#8250;</button>
+</div>
+
+<!-- ================= Achievements ================= -->
+<article class="page" id="achievements" hidden>
+  <a class="back" href="#home">&larr; Daksh</a>
+  <h1>Achievements</h1>
+  <p class="lede">Race results, recognition and what came before triathlon.</p>
+  <ul class="rows">
+    <li>
+      <div class="when">1 Dec 2024</div>
+      <div>
+        <h2>World&rsquo;s youngest Ironman</h2>
+        <p>Full-distance Ironman Western Australia, Busselton, finished on his 18th birthday. Eighteen is the minimum age for the race. Around 3,500 athletes from 52 countries took part.</p>
+        <div class="splits">
+          <div>Swim 3.8 km<strong>1:34:28</strong></div>
+          <div>Bike 180 km<strong>6:40:26</strong></div>
+          <div>Run 42.2 km<strong>5:36:16</strong></div>
+          <div class="tot">Finish<strong>14:14:40</strong></div>
+        </div>
+      </div>
+    </li>
+    <li>
+      <div class="when">1 Nov 2026</div>
+      <div>
+        <h2>World Championship qualifier</h2>
+        <p>Ironman 70.3 Goa in 5:21:16. Fourth in the men&rsquo;s 18&ndash;24 age group and 15th overall of 1,331. Qualified for the Ironman 70.3 World Championship in Chattanooga, USA, 28&ndash;29 August 2027.</p>
+      </div>
+    </li>
+    <li>
+      <div class="when">Apr 2026</div>
+      <div>
+        <h2>Yuva Nag Bhushan Award 2025</h2>
+        <p>Presented by the Nag Bhushan Award Foundation in Nagpur, at the ceremony where Satyanarayan Nuwal received the Nag Bhushan Award.</p>
+      </div>
+    </li>
+    <li>
+      <div class="when">Nov 2025</div>
+      <div>
+        <h2>Ironman 70.3 Goa</h2>
+        <p>5 hours 48 minutes. Eighth in the men&rsquo;s 18&ndash;24 age group.</p>
+      </div>
+    </li>
+    <li>
+      <div class="when">Cycling</div>
+      <div>
+        <h2>Tour de Thar, 100 km</h2>
+        <p>Bikaner. 2:44:52, a personal best, at an average of 36 km/h.</p>
+      </div>
+    </li>
+    <li>
+      <div class="when">Running</div>
+      <div>
+        <h2>Tiger Marathon, 10 km</h2>
+        <p>Nagpur. Third overall.</p>
+      </div>
+    </li>
+    <li>
+      <div class="when">Mountains</div>
+      <div>
+        <h2>Everest Base Camp and a mountaineering course</h2>
+        <p>Trekked to Everest Base Camp and completed a mountaineering course with an A grade before turning to triathlon.</p>
+      </div>
+    </li>
+  </ul>
+  <p class="note">Trains with Dr Amit Samarth at Miles N Milers Endurance Sports Academy, Nagpur. Studies design (B.Des) at IIITDM Jabalpur.</p>
+</article>
+
+<!-- ================= Journey ================= -->
+<article class="page" id="journey" hidden>
+  <a class="back" href="#home">&larr; Daksh</a>
+  <h1>Journey</h1>
+  <p class="lede">From mountain trails to the longest day in triathlon.</p>
+  <div class="shots">
+    <figure><img src="img/j1.jpg" alt="A boy with arms raised on a ridge below a snow slope"><figcaption>2017. The mountains came first.</figcaption></figure>
+    <figure><img src="img/j2.jpg" alt="Climber descending a rock face on a rope"><figcaption>2022. On the rope.</figcaption></figure>
+    <figure><img src="img/j3.jpg" alt="Cyclist resting beside a road bike on a highway"><figcaption>2023. Long days on the road bike.</figcaption></figure>
+    <figure><img src="img/j4.jpg" alt="Rider in an aero tuck on a forest road"><figcaption>1 December 2024. The bike leg in Busselton.</figcaption></figure>
+  </div>
+  <ul class="rows">
+    <li><div class="when">Early years</div><div><h2>Outdoors from the start</h2><p>Treks, rope work and a mountaineering course passed with an A grade. A trek to Everest Base Camp.</p></div></li>
+    <li><div class="when">2024</div><div><h2>A year of preparation</h2><p>Too young to enter sooner, he trained for about a year with Dr Amit Samarth in Nagpur, and passed his 12th-grade board exams with merit.</p></div></li>
+    <li><div class="when">1 Dec 2024</div><div><h2>Busselton</h2><p>A full Ironman on the first day he was old enough to start one. 14:14:40.</p></div></li>
+    <li><div class="when">2025</div><div><h2>Goa, first time</h2><p>Ironman 70.3 Goa in 5:48, eighth in his age group.</p></div></li>
+    <li><div class="when">2026</div><div><h2>Goa, 27 minutes faster</h2><p>5:21:16, 15th overall, and a place at the World Championship.</p></div></li>
+    <li><div class="when">Aug 2027</div><div><h2>Chattanooga</h2><p>Ironman 70.3 World Championship, Tennessee, USA.</p></div></li>
+  </ul>
+</article>
+
+<!-- ================= About ================= -->
+<article class="page" id="about" hidden>
+  <a class="back" href="#home">&larr; Daksh</a>
+  <h1>About</h1>
+  <p class="lede">Daksh Khante. Triathlete from Nagpur, India.</p>
+  <div class="bio">
+    <img src="img/about.jpg" width="1125" height="1500" loading="lazy" decoding="async" alt="Daksh holding his Ironman finisher medal beside a swimming pool">
+    <div>
+      <p>Daksh came to endurance sport through the mountains: a trek to Everest Base Camp and a mountaineering course passed with an A grade. Cycling and running followed, then triathlon.</p>
+      <p>On 1 December 2024, the day he turned 18, he finished the full-distance Ironman Western Australia in Busselton in 14:14:40. Eighteen is the youngest age at which anyone may start the race.</p>
+      <p>He trains under Dr Amit Samarth at Miles N Milers Endurance Sports Academy in Nagpur and studies design at IIITDM Jabalpur. In August 2027 he races the Ironman 70.3 World Championship in Chattanooga, USA.</p>
+    </div>
+  </div>
+  <ul class="rows">
+    <li><div class="when">Home</div><div><h2>Nagpur, Maharashtra, India</h2></div></li>
+    <li><div class="when">Coach</div><div><h2>Dr Amit Samarth</h2><p>Miles N Milers Endurance Sports Academy, Nagpur.</p></div></li>
+    <li><div class="when">Studies</div><div><h2>B.Des, IIITDM Jabalpur</h2></div></li>
+    <li><div class="when">Honour</div><div><h2>Yuva Nag Bhushan Award 2025</h2></div></li>
+  </ul>
+</article>
+
+<!-- ================= Gallery ================= -->
+<article class="page wide" id="gallery" hidden>
+  <a class="back" href="#home">&larr; Daksh</a>
+  <h1>Gallery</h1>
+  <p class="lede">Race day in Busselton, and the training around it. Tap a photo to open it.</p>
+  <div class="gal">
+    <button type="button" data-cap="Finish line, Busselton" data-yr="2024"><img src="img/g01.jpg" width="998" height="1500" loading="lazy" decoding="async" alt="Daksh at the finish arch with the Indian flag on his shoulders"></button>
+    <button type="button" data-cap="Bike leg, Busselton" data-yr="2024"><img src="img/g02.jpg" width="1500" height="998" loading="lazy" decoding="async" alt="Head-on view of Daksh riding in an aero tuck"></button>
+    <button type="button" data-cap="Swim, Busselton" data-yr="2024"><img src="img/g03.jpg" width="1500" height="1000" loading="lazy" decoding="async" alt="Daksh in a wetsuit with one arm raised against a blue sky"></button>
+    <button type="button" data-cap="Finish chute, Busselton" data-yr="2024"><img src="img/g04.jpg" width="1500" height="1000" loading="lazy" decoding="async" alt="Night finish on the red carpet with the flag held overhead"></button>
+    <button type="button" data-cap="Bike leg, Busselton" data-yr="2024"><img src="img/g05.jpg" width="1001" height="1500" loading="lazy" decoding="async" alt="Riding a forest road under tall trees"></button>
+    <button type="button" data-cap="Run, Busselton" data-yr="2024"><img src="img/g06.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="Running past spectators on the marathon course"></button>
+    <button type="button" data-cap="Bike leg, Busselton" data-yr="2024"><img src="img/g07.jpg" width="1500" height="998" loading="lazy" decoding="async" alt="Side view of the aero tuck on a country road"></button>
+    <button type="button" data-cap="Finish arch, Busselton" data-yr="2024"><img src="img/g08.jpg" width="998" height="1500" loading="lazy" decoding="async" alt="Coming under the finish gantry at night with the flag"></button>
+    <button type="button" data-cap="Finisher medal" data-yr="2025"><img src="img/g09.jpg" width="1125" height="1500" loading="lazy" decoding="async" alt="Daksh holding his Ironman finisher medal beside a pool"></button>
+    <button type="button" data-cap="Ironman 70.3 Goa" data-yr="2025"><img src="img/g10.jpg" width="844" height="1500" loading="lazy" decoding="async" alt="Running in Goa, seen from the side"></button>
+    <button type="button" data-cap="Training ride" data-yr="2026"><img src="img/g11.jpg" width="1125" height="1500" loading="lazy" decoding="async" alt="Side view of Daksh on a road bike"></button>
+    <button type="button" data-cap="Run in the rain" data-yr="2025"><img src="img/g12.jpg" width="1125" height="1500" loading="lazy" decoding="async" alt="Running on a wet road"></button>
+    <button type="button" data-cap="Ride day" data-yr="2025"><img src="img/g13.jpg" width="1125" height="1500" loading="lazy" decoding="async" alt="Daksh in helmet and sunglasses under strings of flags"></button>
+    <button type="button" data-cap="Before a ride" data-yr="2026"><img src="img/g14.jpg" width="1125" height="1500" loading="lazy" decoding="async" alt="Standing with his road bike"></button>
+    <button type="button" data-cap="Road run" data-yr="2026"><img src="img/g15.jpg" width="1126" height="1500" loading="lazy" decoding="async" alt="Running on an empty road"></button>
+    <button type="button" data-cap="Ride day" data-yr="2025"><img src="img/g16.jpg" width="1125" height="1500" loading="lazy" decoding="async" alt="Standing behind his road bike"></button>
+  </div>
+</article>
+
+<!-- ================= Next race ================= -->
+<article class="page" id="next" hidden>
+  <a class="back" href="#home">&larr; Daksh</a>
+  <h1>Next race</h1>
+  <p class="lede">Ironman 70.3 World Championship. Chattanooga, Tennessee, USA. 28&ndash;29 August 2027.</p>
+  <p class="count" id="count"><strong id="days">270</strong>days to race weekend</p>
+  <ul class="rows">
+    <li>
+      <div class="when">The race</div>
+      <div>
+        <h2>113 km, half the Ironman distance</h2>
+        <div class="splits">
+          <div>Swim<strong>1.9 km</strong></div>
+          <div>Bike<strong>90 km</strong></div>
+          <div>Run<strong>21.1 km</strong></div>
+        </div>
+      </div>
+    </li>
+    <li>
+      <div class="when">Qualified</div>
+      <div>
+        <h2>Ironman 70.3 Goa, 1 November 2026</h2>
+        <p>5:21:16. Fourth in the men&rsquo;s 18&ndash;24 age group and 15th overall of 1,331.</p>
+      </div>
+    </li>
+  </ul>
+</article>
+
+<!-- ================= News ================= -->
+<article class="page" id="news" hidden>
+  <a class="back" href="#home">&larr; Daksh</a>
+  <h1>News</h1>
+  <p class="lede">Press coverage. Each link opens the original article.</p>
+  <ul class="rows">
+    <li><div class="when">2 Nov 2026</div><div><h2><a href="https://thelivenagpur.com/2026/11/02/nagpur-triathletes-daksh-khante-and-jidnyasa-zade-qualify-for-ironman-70-3-world-championship-2027/" target="_blank" rel="noopener">Nagpur triathletes qualify for Ironman 70.3 World Championship 2027</a></h2><p class="src">The Live Nagpur</p></div></li>
+    <li><div class="when">Apr 2026</div><div><h2><a href="https://m.dailyhunt.in/news/india/english/nagpur+today+english-epaper-nagpure/bhagwat+hails+nuwals+success+as+symbol+of+selfreliant+india+at+nag+bhushan+awards-newsid-n710125090" target="_blank" rel="noopener">Nag Bhushan Awards: Nuwal and Daksh honoured in Nagpur</a></h2><p class="src">Nagpur Today</p></div></li>
+    <li><div class="when">14 Nov 2025</div><div><h2><a href="https://www.thehitavada.com//Encyc/2025/11/14/miles-n-milers-athletes-shine-at-ironman-.html" target="_blank" rel="noopener">Miles N Milers athletes shine at Ironman</a></h2><p class="src">The Hitavada</p></div></li>
+    <li><div class="when">13 Nov 2025</div><div><h2><a href="https://www.lokmattimes.com/nagpur/miles-n-milers-athletes-shine-at-ironman-goa/" target="_blank" rel="noopener">Miles N Milers athletes shine at Ironman Goa</a></h2><p class="src">Lokmat Times</p></div></li>
+    <li><div class="when">2 Dec 2024</div><div><h2><a href="https://www.nagpurtoday.in/nagpurs-pride-daksh-becomes-worlds-youngest-ironman-in-style/" target="_blank" rel="noopener">Nagpur&rsquo;s pride: Daksh becomes world&rsquo;s youngest &lsquo;Ironman&rsquo; in style!</a></h2><p class="src">Nagpur Today</p></div></li>
+    <li><div class="when">College</div><div><h2><a href="https://www.iiitdmj.ac.in/achievement.php" target="_blank" rel="noopener">Student achievements</a></h2><p class="src">IIITDM Jabalpur</p></div></li>
+  </ul>
+</article>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  var still=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var home=document.getElementById('home');
+  var pages={about:'About',achievements:'Achievements',journey:'Journey',gallery:'Gallery',next:'Next race',news:'News'};
+  var homeY=0, scenes=null;
+
+  /* ---- hash views ---- */
+  function view(){
+    var h=(location.hash||'').replace('#','');
+    var sub=pages[h]?h:'';
+    if(sub&&!home.hidden){homeY=window.scrollY;}
+    home.hidden=!!sub;
+    Object.keys(pages).forEach(function(k){document.getElementById(k).hidden=(k!==sub);});
+    if(window._lbClose){window._lbClose();}
+    root.classList.toggle('sub',!!sub);
+    window.scrollTo(0,sub?0:homeY);
+    tick();
+  }
+  window.addEventListener('hashchange',view);
+
+  /* the same menu at the foot of every sub-page */
+  Object.keys(pages).forEach(function(k){
+    var nav=document.createElement('nav');nav.className='subnav';nav.setAttribute('aria-label','More');
+    Object.keys(pages).forEach(function(j){
+      var a=document.createElement('a');a.href='#'+j;a.textContent=pages[j];
+      if(j===k){a.setAttribute('aria-current','page');}
+      nav.appendChild(a);
+    });
+    document.getElementById(k).appendChild(nav);
+  });
+
+  /* days to the next race */
+  (function(){
+    var d=Math.ceil((Date.UTC(2027,7,28)-Date.now())/864e5),el=document.getElementById('days');
+    if(d>0){el.textContent=d;}else{document.getElementById('count').hidden=true;}
+  })();
+
+  /* gallery viewer: tap to open, arrows / swipe / keys to move, tap the dark to close */
+  (function(){
+    var items=[].slice.call(document.querySelectorAll('.gal button')),lb=document.getElementById('lb');
+    var im=document.getElementById('lbimg'),cn=document.getElementById('lbn'),cc=document.getElementById('lbc');
+    var at=-1,last=null,x0=null;
+    function show(i){
+      at=(i+items.length)%items.length;var b=items[at],t=b.querySelector('img');
+      im.style.animation='none';void im.offsetWidth;im.style.animation='';
+      im.src=t.getAttribute('src');im.alt=t.alt;
+      cn.textContent=(at+1)+' / '+items.length;cc.textContent=b.getAttribute('data-cap')+' \u00b7 '+b.getAttribute('data-yr');
+    }
+    function open(i){last=items[i];lb.hidden=false;document.body.style.overflow='hidden';show(i);document.getElementById('lbx').focus();}
+    function close(){if(lb.hidden){return;}lb.hidden=true;document.body.style.overflow='';im.removeAttribute('src');if(last&&last.focus){last.focus();}}
+    window._lbClose=close;
+    items.forEach(function(b,i){b.addEventListener('click',function(){open(i);});});
+    document.getElementById('lbx').addEventListener('click',close);
+    document.getElementById('lbp').addEventListener('click',function(e){e.stopPropagation();show(at-1);});
+    document.getElementById('lbnx').addEventListener('click',function(e){e.stopPropagation();show(at+1);});
+    lb.addEventListener('click',function(e){if(e.target===lb){close();}});
+    lb.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});
+    lb.addEventListener('touchend',function(e){
+      if(x0===null){return;}var dx=e.changedTouches[0].clientX-x0;x0=null;
+      if(Math.abs(dx)>45){show(at+(dx<0?1:-1));}
+    },{passive:true});
+    document.addEventListener('keydown',function(e){
+      if(lb.hidden){return;}
+      if(e.key==='Escape'){close();}else if(e.key==='ArrowRight'){show(at+1);}else if(e.key==='ArrowLeft'){show(at-1);}
+    });
+  })();
+
+  /* size the name to span the screen, whichever font loaded */
+  var nameEl=document.querySelector('.big.name');
+  function fitName(){
+    if(!nameEl||home.hidden){return;}
+    var avail=nameEl.parentNode.clientWidth-2*parseFloat(getComputedStyle(nameEl.parentNode).paddingLeft);
+    var fs=parseFloat(getComputedStyle(nameEl).fontSize),w=nameEl.getBoundingClientRect().width;
+    if(w>0&&avail>0){nameEl.style.fontSize=Math.min(fs*avail/w*0.98,window.innerHeight*0.42)+'px';}
+  }
+  fitName();
+  if(document.fonts&&document.fonts.ready){document.fonts.ready.then(fitName);}
+  window.addEventListener('resize',fitName);
+
+  if(still){view();return;}
+  root.classList.add('js');
+
+  /* numbers count up as their line arrives */
+  function countUp(el){
+    var to=+el.getAttribute('data-count'),dec=+(el.getAttribute('data-dec')||0),t0=performance.now(),dur=1000;
+    (function step(now){
+      var t=Math.min(1,(now-t0)/dur);t=1-Math.pow(1-t,3);
+      el.textContent=(to*t).toFixed(dec);
+      if(t<1&&el._run){requestAnimationFrame(step);}else{el.textContent=to.toFixed(dec);}
+    })(t0);
+  }
+  var moreEl=document.querySelector('.more');
+
+  /* hero stage: a slow saffron glow and streaks of light rushing past the rider */
+  var cv=document.querySelector('.fx'),cut=document.querySelector('.cut'),cx2=cv&&cv.getContext('2d'),P=[],fw=0,fh=0,ox=0,oy=0,heroOn=true,t00=performance.now(),last=t00;
+  var ruleEl=document.querySelector('.tease .rule'),E=[],eAcc=0,SS=null,ssNext=4.5;
+  var ash=document.querySelector('.ash'),ax=ash&&ash.getContext('2d'),A=[],teaseOn=1,ringT=-1e9,revealed=false;
+  var heroTarget=0,heroS=0,heroPin=null,glow=0;
+  function heroFrame(dt){
+    if(!heroPin){return;}
+    /* ease toward the scroll position: quick flicks still unfold slowly */
+    var rate=heroTarget>heroS?0.6:2.2;
+    heroS+=(heroTarget-heroS)*(1-Math.exp(-dt*rate));
+    if(Math.abs(heroTarget-heroS)<0.0004){heroS=heroTarget;}
+    var p=heroS,pin=heroPin;
+    var to=clamp(1-(p-0.025)/0.06),tc=clamp(1-(p-0.06)/0.26),rv=clamp((p-0.06)/0.36);rv=rv*rv*(3-2*rv);
+    teaseOn=to;glow=clamp((p-0.14)/0.3);
+    pin.style.setProperty('--to',to.toFixed(3));pin.style.setProperty('--tc',tc.toFixed(3));
+    pin.style.setProperty('--gl',glow.toFixed(3));
+    pin.style.setProperty('--cb',Math.pow(clamp((p-0.09)/0.33),1.7).toFixed(3));
+    pin.style.setProperty('--cs',(1.16-0.16*rv+0.1*clamp((p-0.42)/0.58)).toFixed(4));
+    if(p>0.3&&!revealed){revealed=true;ringT=performance.now();}else if(p<0.1){revealed=false;}
+    [].forEach.call(pin.querySelectorAll('.beat'),function(b){
+      var a=+b.getAttribute('data-a'),z=+b.getAttribute('data-b');
+      var o=clamp((p-a)/0.1)*clamp((z-p)/0.07);o=o*o*(3-2*o);
+      b.style.setProperty('--o',o.toFixed(3));
+      var c=b.querySelector('[data-count]');
+      if(c){if(o>0.5&&!c._run){c._run=true;countUp(c);}else if(o<0.02&&c._run){c._run=false;}}
+    });
+  }
+  function seed(p,fresh){p.a=Math.random()*Math.PI*2;p.r=fresh?Math.random():0.04+Math.random()*0.1;p.v=0.05+Math.random()*0.13;p.w=0.6+Math.random()*1.1;p.c=Math.random()<0.35?'255,153,51':'236,226,210';}
+  function sizeFx(){
+    if(!cv){return;}
+    var r=cv.getBoundingClientRect(),d=Math.min(window.devicePixelRatio||1,2);
+    fw=r.width;fh=r.height;cv.width=Math.round(fw*d);cv.height=Math.round(fh*d);cx2.setTransform(d,0,0,d,0,0);
+    var cr=cut.getBoundingClientRect();
+    ox=(cr.width?cr.left+cr.width/2:fw/2)-r.left;oy=(cr.height?cr.top+cr.height*0.3:fh*0.36)-r.top;
+    var n=fw<600?46:80;P=[];for(var i=0;i<n;i++){var p={};seed(p,true);P.push(p);}
+    if(ash){
+      ash.width=Math.round(fw*d);ash.height=Math.round(fh*d);ax.setTransform(d,0,0,d,0,0);A=[];
+      var m=fw<600?54:90;
+      for(var j=0;j<m;j++){A.push({x:Math.random()*fw,y:Math.random()*fh,s:0.5+Math.random()*1.6,vx:-5-Math.random()*16,vy:7+Math.random()*22,a:0.08+Math.random()*0.26,ph:Math.random()*6.28,e:Math.random()<0.13});}
+    }
+  }
+  function drawFx(now){
+    requestAnimationFrame(drawFx);
+    if(!heroOn||home.hidden||!fw){last=now;return;}
+    var dt=Math.min(0.05,(now-last)/1000);last=now;
+    var R=Math.sqrt(fw*fw+fh*fh)*0.62,t=(now-t00)/1000;
+    heroFrame(dt);
+    if(ash){
+      ax.clearRect(0,0,fw,fh);
+      if(teaseOn>0.01){
+        for(var j=0;j<A.length;j++){
+          var q=A[j];q.x+=(q.vx+Math.sin(t*0.7+q.ph)*6)*dt;q.y+=q.vy*dt;
+          if(q.y>fh+4){q.y=-4;q.x=Math.random()*(fw+80);}
+          if(q.x<-4){q.x=fw+4;}
+          var fl=q.e?(0.55+0.45*Math.sin(t*3.1+q.ph)):1;
+          ax.fillStyle=q.e?'rgba(255,138,48,'+(Math.min(0.75,q.a*2.4)*fl*teaseOn).toFixed(3)+')':'rgba(168,173,182,'+(q.a*teaseOn).toFixed(3)+')';
+          ax.beginPath();ax.arc(q.x,q.y,q.s,0,6.2832);ax.fill();
+        }
+        /* a shooting star crosses the sky above the name every so often */
+        if(!SS&&t>ssNext){
+          var sd=Math.random()<0.5?-1:1,sm=1.7+Math.random()*0.7,sp0=Math.max(190,fw*0.34);
+          var sa=Math.asin(Math.min(0.55,fh*(0.08+Math.random()*0.1)/(sp0*sm*0.75)));  /* stays in the sky above the name */
+          SS={x:sd>0?fw*(0.04+Math.random()*0.3):fw*(0.66+Math.random()*0.3),y:fh*(0.05+Math.random()*0.17),vx:sd*Math.cos(sa),vy:Math.sin(sa),l:0,m:sm,sp:sp0,len:80+Math.random()*70};
+          ssNext=t+9+Math.random()*8;
+        }
+        if(SS){
+          SS.l+=dt;var sf=SS.l/SS.m;
+          if(sf>=1){SS=null;}
+          else{
+            var se=sf*(2-sf),hx=SS.x+SS.vx*SS.sp*SS.m*se*0.75,hy=SS.y+SS.vy*SS.sp*SS.m*se*0.75;
+            var sl=SS.len*Math.min(1,sf*4),tx=hx-SS.vx*sl,ty=hy-SS.vy*sl,sA=Math.sin(Math.PI*Math.min(1,sf*1.15))*teaseOn;
+            var sg=ax.createLinearGradient(hx,hy,tx,ty);
+            sg.addColorStop(0,'rgba(236,240,250,'+(0.85*sA).toFixed(3)+')');sg.addColorStop(0.25,'rgba(200,210,232,'+(0.4*sA).toFixed(3)+')');sg.addColorStop(1,'rgba(200,210,232,0)');
+            ax.strokeStyle=sg;ax.lineWidth=1.3;ax.lineCap='round';ax.beginPath();ax.moveTo(hx,hy);ax.lineTo(tx,ty);ax.stroke();
+            ax.fillStyle='rgba(255,255,255,'+(0.9*sA).toFixed(3)+')';ax.beginPath();ax.arc(hx,hy,1.1,0,6.2832);ax.fill();
+          }
+        }
+        /* sparks lifting off the burning line under the name */
+        if(ruleEl&&t>3){
+          var rx=ruleEl.offsetLeft,ry=ruleEl.offsetTop,rw=ruleEl.offsetWidth;
+          eAcc+=dt*(fw<600?6:8)*Math.min(1,(t-3)/3);
+          while(eAcc>1){eAcc-=1;var u=0.5+(Math.random()-0.5)*0.84;
+            E.push({x:rx+rw*u,y:ry,vx:(Math.random()-0.5)*5,vy:-(5+Math.random()*11),l:0,m:2.4+Math.random()*2.6,s:0.5+Math.random()*1.0,ph:Math.random()*6.28});}
+          ax.globalCompositeOperation='lighter';
+          for(var e=E.length-1;e>=0;e--){
+            var s2=E[e];s2.l+=dt;if(s2.l>s2.m){E.splice(e,1);continue;}
+            s2.x+=(s2.vx+Math.sin(t*1.1+s2.ph)*4)*dt;s2.y+=s2.vy*dt;s2.vy*=(1-0.12*dt);
+            var f=s2.l/s2.m,al=0.8*Math.min(1,f*6)*Math.pow(1-f,1.4)*teaseOn;
+            ax.fillStyle='rgba(255,'+Math.round(214-150*f)+','+Math.round(130-118*f)+','+al.toFixed(3)+')';
+            ax.beginPath();ax.arc(s2.x,s2.y,s2.s*(1-0.4*f),0,6.2832);ax.fill();
+          }
+          ax.globalCompositeOperation='source-over';
+        }
+      }
+    }
+    cx2.clearRect(0,0,fw,fh);
+    var g=cx2.createRadialGradient(ox,oy,0,ox,oy,R*0.7),k=(0.06+0.03*Math.sin(t*0.5))*glow;
+    g.addColorStop(0,'rgba(255,153,51,'+k.toFixed(3)+')');g.addColorStop(0.5,'rgba(255,153,51,'+(k*0.25).toFixed(3)+')');g.addColorStop(1,'rgba(255,153,51,0)');
+    cx2.fillStyle=g;cx2.fillRect(0,0,fw,fh);
+    var rt=(now-ringT)/2600;
+    if(rt>=0&&rt<1){
+      var RR=Math.max(fw,fh)*(0.06+0.6*(1-Math.pow(1-rt,3)));
+      cx2.strokeStyle='rgba(255,140,40,'+(0.32*(1-rt)*(1-rt)).toFixed(3)+')';cx2.lineWidth=1.2;
+      cx2.beginPath();cx2.arc(ox,oy,RR,0,6.2832);cx2.stroke();
+    }
+    cx2.lineCap='round';
+    for(var i=0;i<P.length;i++){
+      var p=P[i];p.r+=p.v*dt*(0.25+p.r*1.9)*0.5;
+      if(p.r>1.05){seed(p,false);}
+      var co=Math.cos(p.a),si=Math.sin(p.a),r0=p.r*R,len=(8+p.r*p.r*150)*(fw<600?0.7:1);
+      var al=Math.min(1,p.r*3.2)*(1-p.r)*0.36*glow;
+      cx2.strokeStyle='rgba('+p.c+','+al.toFixed(3)+')';cx2.lineWidth=p.w;
+      cx2.beginPath();cx2.moveTo(ox+co*r0,oy+si*r0);cx2.lineTo(ox+co*(r0+len),oy+si*(r0+len));cx2.stroke();
+    }
+  }
+  if(cv&&cx2){
+    sizeFx();window.addEventListener('resize',sizeFx);
+    if(!cut.complete){cut.addEventListener('load',sizeFx);}
+    requestAnimationFrame(drawFx);
+  }
+
+  scenes=[].slice.call(document.querySelectorAll('.scene'));
+  var kmEl=document.getElementById('km'),legEl=document.getElementById('leg'),clock=document.getElementById('clock');
+  var TOTAL=51280; /* 14:14:40 in seconds */
+  function clamp(v){return v<0?0:v>1?1:v;}
+  function pad(n){return (n<10?'0':'')+n;}
+  var raf=0;
+  function tick(){
+    raf=0;
+    if(!scenes){return;}
+    if(home.hidden){root.style.setProperty('--odo',0);root.style.setProperty('--prog',0);return;}
+    var vh=window.innerHeight,km=0,leg='Start',heroP=0,done=false,lastI=scenes.length-1;
+    var fadePx=vh*0.5;   /* the next picture dissolves in over the last half-screen of scroll */
+    scenes.forEach(function(sc,i){
+      var r=sc.getBoundingClientRect(),span=(i===lastI)?Math.max(1,r.height-vh):r.height;
+      var q=-r.top/span,p=clamp(q);
+      var pin=sc.firstElementChild;
+      var op=(i===0||r.top<=0)?1:clamp((fadePx-r.top)/fadePx);
+      var on=op>0&&(q<1||i===lastI);
+      pin.style.zIndex=10+i;
+      pin.style.visibility=on?'visible':'hidden';
+      pin.style.opacity=on?op.toFixed(3):0;
+      if(i===0){heroOn=on;heroTarget=p;heroPin=pin;heroP=p;}
+      if(!on){return;}
+      pin.style.setProperty('--s',(1.14-0.14*p).toFixed(4));
+      pin.style.setProperty('--dx',((0.5-p)*1.6).toFixed(3)+'%');
+      if(i!==0){[].forEach.call(pin.querySelectorAll('.beat'),function(b){
+        var a=+b.getAttribute('data-a'),z=+b.getAttribute('data-b');
+        var o=clamp((p-a)/0.1)*clamp((z-p)/0.08);
+        b.style.setProperty('--o',o.toFixed(3));
+        var c=b.querySelector('[data-count]');
+        if(c){
+          if(o>0.35&&!c._run){c._run=true;countUp(c);}
+          else if(o<0.02&&c._run){c._run=false;}
+        }
+      });}
+      var name=sc.getAttribute('data-scene');
+      if(sc.hasAttribute('data-km0')&&q>=0){
+        var k0=+sc.getAttribute('data-km0'),k1=+sc.getAttribute('data-km1');
+        km=k0+(k1-k0)*clamp(p/0.8);leg=sc.getAttribute('data-leg');
+      }
+      if(name==='finish'){
+        var rv=clamp((p-0.47)/0.13);
+        pin.style.setProperty('--rv',rv.toFixed(3));pin.style.setProperty('--sh',(1-0.5*rv).toFixed(3));
+        var t=clamp((p-0.03)/0.36);t=1-Math.pow(1-t,3);
+        var s2=Math.round(TOTAL*t);
+        clock.textContent=pad(Math.floor(s2/3600))+':'+pad(Math.floor(s2%3600/60))+':'+pad(s2%60);
+        if(q>=0){leg='Finish';km=226;}
+        if(p>0.5){done=true;}
+        if(moreEl){moreEl.classList.toggle('in',p>0.88);}
+      }
+    });
+    kmEl.textContent=(km<10?'00':km<100?'0':'')+km.toFixed(1);
+    legEl.textContent=leg;
+    root.style.setProperty('--odo',(heroP>0.9&&!done)?1:0);
+    var max=document.documentElement.scrollHeight-vh;
+    root.style.setProperty('--prog',max>0?clamp(window.scrollY/max).toFixed(4):0);
+  }
+  function req(){if(!raf){raf=requestAnimationFrame(tick);}}
+  window.addEventListener('scroll',req,{passive:true});
+  window.addEventListener('resize',req);
+  window.addEventListener('load',req);
+  view();tick();
+})();
+</script>
+</body>
+</html>
