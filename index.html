@@ -266,7 +266,8 @@ html:not(.js) .cut{position:relative;left:auto;bottom:auto;transform:none;displa
   background:linear-gradient(100deg,#6d7178 0%,#a9adb3 40%,#e9e4da 50%,#a9adb3 60%,#6d7178 100%);background-size:280% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:glint 7s ease-in-out infinite}
 .g-card h2 b{display:block;font-weight:500}
 .g-from{margin:2.2rem 0 0;font-size:.78rem;letter-spacing:.26em;padding-left:.26em;text-transform:uppercase;color:#8d867a;line-height:2.1}
-.g-from span{display:block;font-size:1.22em;letter-spacing:.16em;color:#d8c8ac}
+.g-from span{display:block;white-space:nowrap;font-size:clamp(13px,4.35vw,3.8rem);letter-spacing:.06em;line-height:1.35;margin-top:.35rem;color:#d8c8ac}
+.g-from{max-width:100vw}
 .gate.party .g-from{color:#a89f90;transition:color 1s}
 .gate.party .g-from span{color:#ffb25c}
 .g-sub{margin:1.2rem 0 2.6rem;font-size:.8rem;letter-spacing:.18em;color:var(--mute)}
@@ -328,7 +329,7 @@ html:not(.js) .cut{position:relative;left:auto;bottom:auto;transform:none;displa
       <button type="submit">Enter</button>
     </form>
     <p class="g-err" id="gerr">Not quite. Try again.</p>
-    <p class="g-from">With best wishes from<br><span>Pranay Bandbuche</span><span>&amp; Vishal Bagul</span></p>
+    <p class="g-from">With best wishes from<br><span class="g-names">Pranay Bandbuche &amp; Vishal Bagul</span></p>
   </div>
   <div class="rib" id="rib" role="button" tabindex="0" aria-label="Cut the ribbon to open the website">
     <i class="rl"></i><i class="rr"></i>
