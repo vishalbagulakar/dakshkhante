@@ -265,7 +265,11 @@ html:not(.js) .cut{position:relative;left:auto;bottom:auto;transform:none;displa
 .g-card h2{margin:0;font-family:var(--body);font-weight:400;text-transform:uppercase;font-size:clamp(1rem,4.6vw,1.9rem);letter-spacing:.42em;padding-left:.42em;line-height:1.7;
   background:linear-gradient(100deg,#6d7178 0%,#a9adb3 40%,#e9e4da 50%,#a9adb3 60%,#6d7178 100%);background-size:280% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:glint 7s ease-in-out infinite}
 .g-card h2 b{display:block;font-weight:500}
-.g-sub{margin:1.2rem 0 2.6rem;font-size:.8rem;letter-spacing:.18em;color:var(--mute)}
+.g-from{margin:1.3rem 0 0;font-size:.62rem;letter-spacing:.3em;padding-left:.3em;text-transform:uppercase;color:#7d766b;line-height:2}
+.g-from span{color:#c9b99f;letter-spacing:.22em}
+.gate.party .g-from{color:#a89f90;transition:color 1s}
+.gate.party .g-from span{color:#ffb25c}
+.g-sub{margin:1.6rem 0 2.6rem;font-size:.8rem;letter-spacing:.18em;color:var(--mute)}
 .g-form{display:flex;align-items:stretch;border:1px solid rgba(236,230,220,.22);border-radius:2px;background:rgba(10,9,8,.7);width:min(84vw,330px)}
 .g-form input{flex:1;min-width:0;background:none;border:0;color:var(--ink);font:inherit;font-size:16px;letter-spacing:.14em;padding:.95rem 1rem;outline:none;text-align:center}
 .g-form input::placeholder{color:#5f5a52;letter-spacing:.24em;text-transform:uppercase;font-size:.7rem}
@@ -315,6 +319,7 @@ html:not(.js) .cut{position:relative;left:auto;bottom:auto;transform:none;displa
   <div class="g-card">
     <p class="g-date">1 December 2026</p>
     <h2>Happy Birthday <b>Daksh</b></h2>
+    <p class="g-from">With best wishes from<br><span>Pranay Bandbuche &amp; Vishal Bagul</span></p>
     <p class="g-sub">A gift, waiting behind one word.</p>
     <form class="g-form" id="gform" autocomplete="off">
       <input id="gpass" type="password" placeholder="Passcode" aria-label="Passcode" autocomplete="off" autocapitalize="off" spellcheck="false">
