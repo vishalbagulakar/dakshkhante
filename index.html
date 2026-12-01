@@ -265,11 +265,11 @@ html:not(.js) .cut{position:relative;left:auto;bottom:auto;transform:none;displa
 .g-card h2{margin:0;font-family:var(--body);font-weight:400;text-transform:uppercase;font-size:clamp(1rem,4.6vw,1.9rem);letter-spacing:.42em;padding-left:.42em;line-height:1.7;
   background:linear-gradient(100deg,#6d7178 0%,#a9adb3 40%,#e9e4da 50%,#a9adb3 60%,#6d7178 100%);background-size:280% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:glint 7s ease-in-out infinite}
 .g-card h2 b{display:block;font-weight:500}
-.g-from{margin:1.3rem 0 0;font-size:.62rem;letter-spacing:.3em;padding-left:.3em;text-transform:uppercase;color:#7d766b;line-height:2}
-.g-from span{color:#c9b99f;letter-spacing:.22em}
+.g-from{margin:2.2rem 0 0;font-size:.78rem;letter-spacing:.26em;padding-left:.26em;text-transform:uppercase;color:#8d867a;line-height:2.1}
+.g-from span{display:block;font-size:1.22em;letter-spacing:.16em;color:#d8c8ac}
 .gate.party .g-from{color:#a89f90;transition:color 1s}
 .gate.party .g-from span{color:#ffb25c}
-.g-sub{margin:1.6rem 0 2.6rem;font-size:.8rem;letter-spacing:.18em;color:var(--mute)}
+.g-sub{margin:1.2rem 0 2.6rem;font-size:.8rem;letter-spacing:.18em;color:var(--mute)}
 .g-form{display:flex;align-items:stretch;border:1px solid rgba(236,230,220,.22);border-radius:2px;background:rgba(10,9,8,.7);width:min(84vw,330px)}
 .g-form input{flex:1;min-width:0;background:none;border:0;color:var(--ink);font:inherit;font-size:16px;letter-spacing:.14em;padding:.95rem 1rem;outline:none;text-align:center}
 .g-form input::placeholder{color:#5f5a52;letter-spacing:.24em;text-transform:uppercase;font-size:.7rem}
@@ -280,13 +280,16 @@ html:not(.js) .cut{position:relative;left:auto;bottom:auto;transform:none;displa
 .g-err.on{opacity:1}
 @keyframes gshake{20%,60%{transform:translateX(-7px)}40%,80%{transform:translateX(7px)}}
 /* celebration: the wish grows, the form goes */
-.gate.party .g-form,.gate.party .g-err,.gate.party .g-sub{opacity:0;pointer-events:none;transition:opacity .6s}
+.g-form,.g-sub{max-height:90px;overflow:hidden}
+.gate.party .g-form,.gate.party .g-err,.gate.party .g-sub{opacity:0;pointer-events:none;max-height:0;height:0;margin-top:0;margin-bottom:0;border-width:0;transition:opacity .5s,max-height 1s ease .3s,height 1s ease .3s,margin 1s ease .3s}
+.gate.party .g-from{margin-top:1.6rem}
 .gate.party .g-card{transform:translateY(-14vh) scale(1.08)}
 .gate.party .g-card h2{-webkit-text-fill-color:#f3ead9;background:none;text-shadow:0 0 28px rgba(255,153,51,.35)}
 .gate.party .g-date{opacity:1}
 /* the ribbon */
 .rib{position:absolute;left:0;right:0;top:56%;height:58px;margin-top:-29px;display:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .gate.ribbon .rib{display:block}
+@media (orientation:landscape){.rib{top:70%}.rib-cue{top:calc(70% + 64px)}}
 .rib:focus{outline:none}
 .rib i{position:absolute;top:0;height:100%;width:50.5%;background:linear-gradient(180deg,#ffb15a 0%,#ff9933 22%,#e07816 60%,#b85a0c 100%);box-shadow:0 10px 30px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,230,190,.6);transform:scaleX(0);transition:transform 1.3s cubic-bezier(.2,.7,.1,1)}
 .rib i::after{content:"";position:absolute;left:0;right:0;top:7px;height:2px;background:rgba(255,236,205,.35);box-shadow:0 38px 0 rgba(120,50,0,.35)}
@@ -319,13 +322,13 @@ html:not(.js) .cut{position:relative;left:auto;bottom:auto;transform:none;displa
   <div class="g-card">
     <p class="g-date">1 December 2026</p>
     <h2>Happy Birthday <b>Daksh</b></h2>
-    <p class="g-from">With best wishes from<br><span>Pranay Bandbuche &amp; Vishal Bagul</span></p>
     <p class="g-sub">A gift, waiting behind one word.</p>
     <form class="g-form" id="gform" autocomplete="off">
       <input id="gpass" type="password" placeholder="Passcode" aria-label="Passcode" autocomplete="off" autocapitalize="off" spellcheck="false">
       <button type="submit">Enter</button>
     </form>
     <p class="g-err" id="gerr">Not quite. Try again.</p>
+    <p class="g-from">With best wishes from<br><span>Pranay Bandbuche</span><span>&amp; Vishal Bagul</span></p>
   </div>
   <div class="rib" id="rib" role="button" tabindex="0" aria-label="Cut the ribbon to open the website">
     <i class="rl"></i><i class="rr"></i>
