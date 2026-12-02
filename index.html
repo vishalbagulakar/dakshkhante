@@ -315,8 +315,10 @@ html:not(.js) .cut{position:relative;left:auto;bottom:auto;transform:none;displa
 </head>
 <body>
 <script>
-/* birthday gate: shown until the passcode "happy birthday" has been entered once in this browser */
-(function(){var d=document.documentElement,done=false;try{done=localStorage.getItem('dk-bday-2026')==='1';}catch(e){}if(!done){d.classList.add('gated');}})();
+/* birthday entry gate: currently OFF (site opens directly). Code kept for demos.
+   To show it: open the site with ?demo at the end of the address (e.g. dakshkhante.com/?demo) and type "demo" or "happy birthday".
+   To switch it back on for everyone: set BDAY_GATE=true below. */
+(function(){var d=document.documentElement,BDAY_GATE=false,demo=/[?&]demo(&|=|$)/.test(location.search),done=false;try{done=localStorage.getItem('dk-bday-2026')==='1';}catch(e){}if((BDAY_GATE&&!done)||demo){d.classList.add('gated');}})();
 </script>
 <div class="gate" id="gate" role="dialog" aria-modal="true" aria-label="Birthday entry">
   <canvas id="gfx" aria-hidden="true"></canvas>
